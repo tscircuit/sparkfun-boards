@@ -14,7 +14,8 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
         />
         <capacitor
           name="C1"
-          connections={{ pin1: ["U1.pin5", "JP1.pin2"], pin2: "net.GND" }}
+          maxDecouplingTraceLength={14}
+          connections={{ pin1: "U1.pin5", pin2: "net.GND" }}
           capacitance={"0.1uF"}
           footprint={"cap0603"}
           schX={-10}
@@ -80,10 +81,7 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
           name="SJ1"
           pinCount={3}
           footprint="solderjumper3_bridged123_p0.8128_pw0.635_ph1.27"
-          bridgedPins={[
-            ["1", "2"],
-            ["2", "3"],
-          ]}
+          bridgedPins={[["1", "2", "3"]]}
           schRotation={-180}
           schX={-2.5}
           schY={2.6}
@@ -95,6 +93,7 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
           pcbX={-8.128}
           pcbY={2.489}
           pcbRotation={90}
+          doNotPlace
         />
         <solderjumper
           name="SJ2"
@@ -110,6 +109,7 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
           pcbY={0.762}
           pcbX={9}
           pcbRotation={180}
+          doNotPlace
         />
         <solderjumper
           name="SJ3"
@@ -125,15 +125,19 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
           pcbY={-3.302}
           pcbX={9}
           pcbRotation={180}
+          doNotPlace
         />
 
         <jumper
           cadModel={null}
           name="JP1"
+          allowOffBoard
           schX={-8}
           footprint={"pinrow7_id1.016mm_od1.88mm_p2.54mm_nosquareplating"}
           pcbY={-7.62}
           connections={{
+            pin1: "net.GND",
+            pin2: "net.V3_3",
             pin3: "U1.pin7",
             pin4: "U1.pin1",
             pin5: "net.SDO",

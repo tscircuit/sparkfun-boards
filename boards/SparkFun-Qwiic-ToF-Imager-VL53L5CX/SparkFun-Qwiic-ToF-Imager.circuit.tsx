@@ -16,10 +16,7 @@ export default () => (
     <solderjumper
       name="JP8"
       footprint="solderjumper3_bridged123_p1.0414_pw0.6604_ph1.27"
-      bridgedPins={[
-        ["1", "2"],
-        ["2", "3"],
-      ]}
+      bridgedPins={[["1", "2", "3"]]}
       layer="bottom"
       pcbX={-1.04}
       pcbY={-3.81}
@@ -31,6 +28,7 @@ export default () => (
         pin3: sel.net().VDDIO,
       }}
       schRotation="180deg"
+      doNotPlace
     />
     <silkscreentext
       text="PSU"
@@ -90,6 +88,7 @@ export default () => (
         pin2: sel.net.V3_3,
         pin1: sel.R3.pin2,
       }}
+      doNotPlace
     />
     <netlabel
       net="V3_3"
@@ -389,6 +388,7 @@ export default () => (
         pin2: sel.net().VDDIO,
         pin1: sel.R1.pin2,
       }}
+      doNotPlace
     />
     <silkscreentext text="INT" layer="bottom" pcbX={-10.3} pcbY={7.5} />
 
@@ -425,10 +425,7 @@ export default () => (
     <solderjumper
       name="I2C"
       footprint="solderjumper3_bridged123_p1.0414_pw0.6604_ph1.27"
-      bridgedPins={[
-        ["1", "2"],
-        ["2", "3"],
-      ]}
+      bridgedPins={[["1", "2", "3"]]}
       layer="bottom"
       pcbX={9.84}
       pcbY={5.08}
@@ -441,6 +438,7 @@ export default () => (
         pin2: sel.net().VDDIO,
         pin3: sel.R4.pin2,
       }}
+      doNotPlace
     />
     <netlabel
       net="VDDIO"
@@ -578,6 +576,7 @@ export default () => (
     <pinheader
       doNotPlace
       name="J3"
+      allowOffBoard
       pinCount={4}
       footprint="pinrow4_p2.54_id1.016_od1.8769_nosquareplating_doublesidedpinlabel_pinlabeltextalignright_pinlabelorthogonal"
       gender="female"
@@ -691,6 +690,7 @@ export default () => (
     <pinheader
       doNotPlace
       name="J5"
+      allowOffBoard
       pinCount={1}
       footprint="pinrow1_id1.016_od1.8769_nosquareplating_doublesidedpinlabel_pinlabeltextalignright_pinlabelorthogonal"
       gender="female"
@@ -715,6 +715,7 @@ export default () => (
     <pinheader
       doNotPlace
       name="J1"
+      allowOffBoard
       pinCount={1}
       footprint="pinrow1_id1.016_od1.8769_nosquareplating_doublesidedpinlabel_pinlabeltextalignleft_pinlabelorthogonal"
       gender="female"
@@ -740,6 +741,7 @@ export default () => (
     <pinheader
       doNotPlace
       name="J6"
+      allowOffBoard
       pinCount={1}
       footprint="pinrow1_id1.016_od1.8769_nosquareplating_doublesidedpinlabel_pinlabeltextalignright_pinlabelorthogonal"
       gender="female"
@@ -765,6 +767,7 @@ export default () => (
     <pinheader
       doNotPlace
       name="J7"
+      allowOffBoard
       pinCount={1}
       footprint="pinrow1_id1.016_od1.8769_nosquareplating_doublesidedpinlabel_pinlabeltextalignleft_pinlabelorthogonal"
       gender="female"
@@ -790,6 +793,7 @@ export default () => (
     <pinheader
       doNotPlace
       name="J8"
+      allowOffBoard
       pinCount={1}
       footprint="pinrow1_id1.016_od1.8769_nosquareplating_doublesidedpinlabel_pinlabeltextalignleft_pinlabelorthogonal"
       gender="female"

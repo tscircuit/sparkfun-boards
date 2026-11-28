@@ -98,9 +98,11 @@ export default () => {
         layer={"bottom"}
         pcbX={0.45}
         pcbY={0}
+        doNotPlace
       />
       <jumper
         name="JP3"
+        allowOffBoard
         cadModel={null}
         schWidth={0.7}
         pinLabels={JPPinlabel}

@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "tscircuit"
 
 export default () => (
@@ -5,8 +6,6 @@ export default () => (
     <chip
       name="U1"
       schX={0}
-      pcbX={0}
-      footprint="soic8_pw0.610_pl2.210_w7.42"
       schPinSpacing={0.3}
       pinLabels={{
         pin8: ["VDD"],
@@ -35,33 +34,30 @@ export default () => (
         pin4: "net.SDA",
         pin5: "net.AL_L",
         pin6: "net.AL_H",
-        pin7: "net.NC",
         pin8: "net.VCC",
       }}
+      {...factoryFootprints.U1}
     />
     <capacitor
       name="C1"
+      maxDecouplingTraceLength={6}
       schX={-3}
       schRotation={-90}
-      footprint="cap0402"
-      pcbX={-1.5}
-      pcbY={3.2}
       capacitance={"0.1uF"}
       connections={{ pin2: "net.GND" }}
+      {...factoryFootprints.C1}
     />
     <capacitor
       name="C2"
       schX={-4}
       schRotation={-90}
-      footprint="cap0402"
-      pcbX={1.5}
-      pcbY={3.2}
       capacitance={"0.22uF"}
       connections={{ pin1: "net.VCC", pin2: "net.GND" }}
+      {...factoryFootprints.C2}
     />
     <resistor
       name="R1"
-      schX={2}
+      schX={1.65}
       schY={1.7}
       pcbX={-6}
       schRotation={-90}
@@ -84,6 +80,7 @@ export default () => (
     <jumper
       cadModel={null}
       name="JP1"
+      allowOffBoard
       schX={5}
       schY={1.1}
       pcbY={-6.4}

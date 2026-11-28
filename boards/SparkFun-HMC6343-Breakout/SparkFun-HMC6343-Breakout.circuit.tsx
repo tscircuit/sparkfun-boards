@@ -112,6 +112,7 @@ const HMC6343Breakout = () => (
       pinCount={3}
       pcbRotation="90deg"
       schRotation="180deg"
+      doNotPlace
     />
 
     <trace from=".SJ1 > .pin2" to="net.V3_3" />
@@ -148,6 +149,7 @@ const HMC6343Breakout = () => (
 
     <jumper
       name="JP1"
+      allowOffBoard
       footprint="pinrow4__p2.54_id1.016_od1.8796"
       pcbX={0}
       pcbY={-8.89}

@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "tscircuit"
 
 const selectors = {
@@ -7,7 +8,7 @@ const selectors = {
 export default () => (
   <board width="19mm" height="12.7mm">
     <chip
-      footprint="vssop8_p0.5_ph0.8_pw0.3"
+      schHeight={0.6}
       manufacturerPartNumber="PCA9306DC"
       pinLabels={{
         pin1: ["GND"],
@@ -34,23 +35,18 @@ export default () => (
         VREF1: { marginTop: 0.4 },
       }}
       schWidth={1.3}
-      pcbRotation={0}
-      pcbX="0.66mm"
-      pcbY="0mm"
       connections={{
         GND: sel.net.GND,
         EN: sel<"VREF2">("U1").VREF2,
       }}
+      {...factoryFootprints.U1}
     />
     <netlabel net="GND" connectsTo={sel.U1.GND} schX={-1.2} schY={-1} />
 
     <capacitor
       capacitance="100pF"
-      pcbX="3.124mm"
-      pcbY="3.048mm"
-      pcbRotation={90}
       name="C1"
-      footprint="0603"
+      maxDecouplingTraceLength={36}
       schX="1.5"
       schY="-1.5"
       schRotation={270}
@@ -58,6 +54,7 @@ export default () => (
         pin1: sel<"VREF2">("U1").VREF2,
         pin2: sel.net.GND,
       }}
+      {...factoryFootprints.C1}
     />
     <resistor
       name="R2"
@@ -109,14 +106,11 @@ export default () => (
       schX={1.5}
       schY={1}
       schRotation={270}
-      footprint="0603"
-      pcbX="1.651mm"
-      pcbY="3.048mm"
-      pcbRotation={90}
       connections={{
         pin2: sel<"VREF2">("U1").VREF2,
         pin1: sel.JP1.pin2,
       }}
+      {...factoryFootprints.R3}
     />
     <resistor
       name="R4"
@@ -124,14 +118,11 @@ export default () => (
       schX={3}
       schY={1}
       schRotation={270}
-      footprint="0603"
-      pcbX="0.152mm"
-      pcbY="3.048mm"
-      pcbRotation={90}
       connections={{
         pin1: sel.JP1.pin1,
         pin2: sel<"SCL2">("U1").SCL2,
       }}
+      {...factoryFootprints.R4}
     />
     <resistor
       name="R5"
@@ -139,14 +130,11 @@ export default () => (
       schX={4}
       schY={1}
       schRotation={270}
-      footprint="0603"
-      pcbX="-1.626mm"
-      pcbY="3.048mm"
-      pcbRotation={90}
       connections={{
         pin2: sel<"SDA2">("U1").SDA2,
         pin1: sel.JP1.pin1,
       }}
+      {...factoryFootprints.R5}
     />
     <netlabel
       net="SDA2"
@@ -177,6 +165,7 @@ export default () => (
         pin3: sel.net.EN,
         pin1: selectors.net.VREF2,
       }}
+      doNotPlace
     />
     <netlabel
       net="EN"
@@ -186,7 +175,9 @@ export default () => (
       connectsTo={sel.JP1.pin3}
     />
     <jumper
+      schWidth={1.575}
       name="J1"
+      allowOffBoard
       doNotPlace
       footprint="pinrow4_p2.54_id1.016_od1.880_nosquareplating_pinlabeltextalignleft_pinlabelorthogonal"
       pcbX="-8.23mm"
@@ -222,7 +213,9 @@ export default () => (
     />
 
     <jumper
+      schWidth={1.575}
       name="J2"
+      allowOffBoard
       doNotPlace
       footprint="pinrow5_p2.54_id1.016_od1.880_nosquareplating_pinlabelorthogonal_pinlabeltextalignright"
       pcbX="8.28mm"
@@ -383,7 +376,7 @@ export default () => (
     <schematictext
       text="and fill in lower jumper."
       schX={3.5}
-      schY={2.5}
+      schY={3.5}
       color="gray"
       anchor="left"
       fontSize={0.1}
@@ -420,5 +413,6 @@ export default () => (
         <schematiccell>5V</schematiccell>
       </schematicrow>
     </schematictable>
+    <trace from="U1.SCL1" to="net.SCL1" />
   </board>
 )

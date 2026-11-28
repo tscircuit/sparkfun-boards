@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "tscircuit"
 import { ACS723 } from "./ACS723"
 import { boardProps } from "@tscircuit/props"
@@ -11,6 +12,7 @@ export default () => {
         pcbY={1.27}
         pcbRotation={-90}
         pinLabels={{ pin1: ["VCC"], pin2: ["VOUT"], pin3: ["GND"] }}
+        doNotPlace
         name="JP1"
         schDirection="left"
         footprint="pinrow3_id1.016_od1.88_nosquareplating_doublesidedpinlabel"
@@ -24,40 +26,38 @@ export default () => {
       />
       <jumper
         cadModel={null}
-        pcbX={-8.255}
-        pcbY={3.81}
+        doNotPlace
         name="JP2"
         schWidth={0.8}
         connections={{ pin1: sel.U1.pin1 }}
         schX={-3.8}
         schY={1.3}
         pinLabels={{ pin1: ["IP_POS"] }}
-        footprint="pinrow1_id3.81_od6.198_nosquareplating_pinlabeltextalignleft"
+        {...factoryFootprints.JP2}
       />
       <jumper
         cadModel={null}
-        pcbX={-4.9}
-        pcbRotation={90}
         schWidth={0.8}
+        doNotPlace
         name="JP3"
         connections={{
           pin2: [sel.U1.pin1, sel.U1.pin2],
           pin1: [sel.U1.pin3, sel.U1.pin4],
         }}
         schX={-3.8}
-        footprint="pinrow2_id1.016_od1.88_nosquareplating"
+        pinLabels={{ pin1: "1", pin2: "2" }}
+        {...factoryFootprints.JP3}
       />
       <jumper
         cadModel={null}
-        pcbX={-8.255}
-        pcbY={-3.81}
+        doNotPlace
         name="JP4"
         schWidth={0.8}
         schX={-3.8}
         schY={-1.3}
         pinLabels={{ pin1: ["IP_NEG"] }}
         connections={{ pin1: sel.U1.pin3 }}
-        footprint="pinrow1_id3.81_od6.198_nosquareplating_pinlabeltextalignleft"
+        {...factoryFootprints.JP4}
       />
       <solderjumper
         name="JP5"
@@ -68,6 +68,7 @@ export default () => {
         layer={"bottom"}
         footprint="solderjumper2_pw0.635_ph1.27_p0.8"
         connections={{ pin2: sel.R1.pin1, pin1: sel.net().GND }}
+        doNotPlace
       />
       <silkscreentext text="ACS723" pcbX={0} pcbY={-5.2} fontSize={1.5} />
       <silkscreentext text="Current Sensor" pcbX={0} pcbY={-6.5} />
@@ -98,7 +99,7 @@ export default () => {
           pcbY={3.429}
           pcbX={2.794}
           schY={-1.3}
-          schX={3}
+          schX={3.55}
           pcbRotation={180}
           schRotation={-90}
           footprint="cap0603"
@@ -108,6 +109,7 @@ export default () => {
         />
         <capacitor
           name="C2"
+          maxDecouplingTraceLength={12}
           capacitance="0.1uF"
           pcbRotation={180}
           pcbY={-3.429}
@@ -185,15 +187,6 @@ export default () => {
         color="gray"
         schX={5}
         schY={-2.6}
-      />
-      <schematictext
-        text="JUMPER-SMT_2_NO_SILK"
-        schRotation={-90}
-        anchor="left"
-        fontSize={0.21}
-        color="gray"
-        schX={8.5}
-        schY={-0.5}
       />
 
       <schematictext

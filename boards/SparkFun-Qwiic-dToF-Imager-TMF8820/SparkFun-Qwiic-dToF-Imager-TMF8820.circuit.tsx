@@ -152,10 +152,12 @@ export default () => (
       bridgedPins={[["1", "2", "3"]]}
       layer={"bottom"}
       schRotation={180}
+      doNotPlace
     />
     <jumper
       doNotPlace
       name="JP2"
+      allowOffBoard
       schWidth={0.7}
       schDirection="right"
       pcbRotation={180}
@@ -293,6 +295,7 @@ export default () => (
     <jumper
       doNotPlace
       name="JP6"
+      allowOffBoard
       schWidth={0.7}
       schDirection="right"
       schX={3}
@@ -320,6 +323,7 @@ export default () => (
       layer={"bottom"}
       connections={{ pin1: sel.R6.pin2, pin2: sel.net.V3_3 }}
       schRotation={90}
+      doNotPlace
     />
     <silkscreentext
       text="dToF"

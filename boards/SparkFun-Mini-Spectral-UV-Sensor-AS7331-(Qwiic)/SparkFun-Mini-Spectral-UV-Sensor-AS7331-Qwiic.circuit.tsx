@@ -1,74 +1,88 @@
 import { AS7331_AQFM_OLGA16_LF_T_R } from "./AS7331"
-import { A1001WV_S_04P } from "./C371588"
-import { sel } from "tscircuit"
+import { factoryAs7331 } from "./factory-as7331"
 
 export default () => {
   return (
-    <board width="25.40mm" height="12.70mm" routingDisabled>
+    <board
+      width="25.40mm"
+      height="12.70mm"
+      layers={4}
+      minBoardEdgeClearance="0.1778mm"
+    >
+      <autoroutingphase
+        minTraceWidth="0.127mm"
+        minTraceToPadEdgeClearance="0.127mm"
+        minViaEdgeToPadEdgeClearance="0.127mm"
+        minBoardEdgeClearance="0.1778mm"
+      />
       <AS7331_AQFM_OLGA16_LF_T_R
         name="U1"
+        schHeight={1.4}
         schX={-0.45}
         schY={1.0}
-        pcbX={0}
-        pcbY={1.9}
-        layer="top"
-        pcbRotation={-90}
         connections={{
           pin1: "net.AGND",
           pin2: "net.AGND",
-          pin3: sel.net().VDDA,
-          pin4: sel.R7.pin1,
+          pin3: "net.VDDA",
+          pin4: "net.AS7331_N_8",
           pin5: "net.AGND",
           pin6: "net.AGND",
-          pin7: "A1.pin2",
-          pin8: "net.SYNC",
+          pin7: "net.ADDR_A1",
+          pin8: "net._SYNC",
           pin9: "net.READY_INT",
-          pin10: sel.net().VDDA,
-          pin11: "net.DGND",
-          pin12: sel.net.SDA,
-          pin13: sel.net.SCL,
-          pin14: "A0.pin2",
+          pin10: "net.V3_3",
+          pin11: "net.GND",
+          pin12: "net.SDA",
+          pin13: "net.SCL",
+          pin14: "net.ADDR_A0",
           pin15: "net.AGND",
           pin16: "net.AGND",
         }}
+        {...factoryAs7331.U1}
       />
 
-      <A1001WV_S_04P
+      {/* Factory copper tie connects the analog and digital returns here. */}
+      <solderjumper
+        name="SUPPLYTIE1"
+        pinCount={2}
+        bridgedPins={[["1", "2"]]}
+        doNotPlace
+        connections={{ pin1: "net.GND", pin2: "net.AGND" }}
+        {...factoryAs7331.SUPPLYTIE1}
+      />
+
+      <chip
         name="J1"
-        schX={-4.95}
+        schX={-5.5}
         schY={-4.9}
-        pcbX={10.55}
-        pcbY={2.9}
-        layer="bottom"
-        pcbRotation={90}
         connections={{
-          pin1: "net.DGND",
-          pin2: sel.net.V3_3,
-          pin3: sel.net.SDA,
-          pin4: sel.net.SCL,
+          pin1: "net.GND",
+          pin2: "net.V3_3",
+          pin3: "net.SDA",
+          pin4: "net.SCL",
         }}
+        {...factoryAs7331.J1}
       />
 
-      <A1001WV_S_04P
+      <chip
         name="J2"
-        schX={-3.0}
+        schX={-3.1}
         schY={-4.9}
-        pcbX={-10.55}
-        pcbY={2.9}
-        layer="bottom"
-        pcbRotation={-90}
         connections={{
-          pin1: "net.DGND",
-          pin2: sel.net.V3_3,
-          pin3: sel.net.SDA,
-          pin4: sel.net.SCL,
+          pin1: "net.GND",
+          pin2: "net.V3_3",
+          pin3: "net.SDA",
+          pin4: "net.SCL",
         }}
+        {...factoryAs7331.J2}
       />
 
       <jumper
+        doNotPlace
         name="J3"
+        allowOffBoard
         // pinLabels={headerPinLabels}
-        schX={-1.0}
+        schX={-0.35}
         schY={-4.75}
         schWidth={0.7}
         schDirection="left"
@@ -78,185 +92,170 @@ export default () => {
             pins: ["pin1", "pin2", "pin3", "pin4", "pin5", "pin6"],
           },
         }}
-        footprint="pinrow6_p2.54_id1.016_od1.8796_nosquareplating_doublesidedpinlabel"
         cadModel={null}
-        pcbX={0}
-        pcbY={-5.05}
-        layer="bottom"
-        pcbRotation={180}
         connections={{
-          pin1: "net.DGND",
-          pin2: "net.SYNC",
-          pin3: "net.READY_INT",
-          pin4: sel.net.SDA,
-          pin5: sel.net.SCL,
-          pin6: sel.net.V3_3,
+          pin1: "net._SYNC",
+          pin2: "net.READY_INT",
+          pin3: "net.GND",
+          pin4: "net.V3_3",
+          pin5: "net.SDA",
+          pin6: "net.SCL",
         }}
+        {...factoryAs7331.J3}
       />
 
       <resistor
         name="R1"
         resistance="2.2k"
-        footprint="0402"
         schX={1.95}
         schY={2.95}
         schRotation={90}
-        layer="bottom"
-        pcbRotation={90}
-        connections={{ pin1: sel.net.SCL, pin2: "I2C.pin3" }}
+        connections={{ pin1: "net.SCL", pin2: "net.AS7331_N_3" }}
+        {...factoryAs7331.R1}
       />
       <resistor
         name="R2"
         resistance="2.2k"
-        footprint="0402"
         schX={2.95}
         schY={2.95}
         schRotation={90}
-        layer="bottom"
-        pcbRotation={90}
-        connections={{ pin1: sel.net.SDA, pin2: "I2C.pin1" }}
+        connections={{ pin1: "net.SDA", pin2: "net.AS7331_N_5" }}
+        {...factoryAs7331.R2}
       />
       <solderjumper
         name="I2C"
-        bridgedPins={[["1"], ["2"], ["3"]]}
-        footprint="solderjumper3_bridged123_pw0.66_pl1.270_p1"
-        layer="bottom"
+        bridgedPins={[["1", "2", "3"]]}
         schX={2.45}
         schY={4.0}
         schRotation={180}
-        pcbRotation={180}
-        connections={{ pin2: sel.net.V3_3 }}
+        connections={{
+          pin1: "net.AS7331_N_5",
+          pin2: "net.V3_3",
+          pin3: "net.AS7331_N_3",
+        }}
+        {...factoryAs7331.I2C}
+        doNotPlace
+        pinCount={3}
       />
 
       <resistor
         name="R3"
-        resistance="100k"
-        footprint="0402"
+        resistance="10k"
         schX={4.25}
         schY={2.4}
         schRotation={-90}
-        layer="bottom"
-        pcbRotation={90}
-        connections={{ pin1: sel.net().VDDA, pin2: "A0.pin1" }}
+        connections={{ pin1: "net.AS7331_N_1", pin2: "net.VDDA" }}
+        {...factoryAs7331.R3}
       />
       <resistor
         name="R4"
-        resistance="100k"
-        footprint="0402"
+        resistance="10k"
         schX={5.2}
         schY={2.4}
         schRotation={-90}
-        layer="bottom"
-        pcbRotation={90}
-        connections={{ pin1: sel.net().VDDA, pin2: "A1.pin1" }}
+        connections={{ pin1: "net.AS7331_N_2", pin2: "net.VDDA" }}
+        {...factoryAs7331.R4}
       />
       <solderjumper
         name="A0"
-        bridgedPins={[["2"], ["3"]]}
-        footprint="solderjumper3_bridged23_pw0.66_pl1.270_p1"
-        layer="bottom"
+        bridgedPins={[["2", "3"]]}
         schX={4.15}
         schY={1.0}
         schRotation={-90}
-        pcbRotation={-90}
-        connections={{ pin3: "net.AGND" }}
+        connections={{
+          pin1: "net.AS7331_N_1",
+          pin2: "net.ADDR_A0",
+          pin3: "net.AGND",
+        }}
+        {...factoryAs7331.A0}
+        doNotPlace
+        pinCount={3}
       />
       <solderjumper
         name="A1"
-        bridgedPins={[["2"], ["3"]]}
-        footprint="solderjumper3_bridged23_pw0.66_pl1.270_p1"
-        layer="bottom"
+        bridgedPins={[["2", "3"]]}
         schX={5.1}
         schY={-1}
         schRotation={-90}
-        pcbRotation={-90}
-        connections={{ pin3: "net.AGND" }}
+        connections={{
+          pin1: "net.AS7331_N_2",
+          pin2: "net.ADDR_A1",
+          pin3: "net.AGND",
+        }}
+        {...factoryAs7331.A1}
+        doNotPlace
+        pinCount={3}
       />
 
       <resistor
         name="R6"
+        schRotation={-90}
         resistance="10"
-        footprint="0402"
         schX={-3.65}
         schY={2.0}
-        pcbX={-4.45}
-        pcbY={2.1}
-        layer="bottom"
-        pcbRotation={180}
-        connections={{ pin1: sel.net.V3_3, pin2: sel.net().VDDA }}
+        connections={{ pin1: "net.V3_3", pin2: "net.VDDA" }}
+        {...factoryAs7331.R6}
       />
       <capacitor
         name="C1"
-        capacitance="1.0uF"
-        footprint="0402"
-        layer="top"
+        capacitance="0.1uF"
         schX={-4.2}
         schY={1.05}
         schRotation={-90}
-        pcbX={-4.45}
-        pcbY={0.55}
-        pcbRotation={90}
-        connections={{ pin1: sel.net().VDDA, pin2: "net.DGND" }}
+        connections={{ pin1: "net.V3_3", pin2: "net.GND" }}
+        maxDecouplingTraceLength={16}
+        {...factoryAs7331.C1}
       />
       <capacitor
         name="C2"
         capacitance="0.1uF"
-        footprint="0402"
-        layer="top"
         schX={-3.05}
         schY={1.05}
         schRotation={-90}
-        pcbX={-2.9}
-        pcbY={0.55}
-        pcbRotation={90}
-        connections={{ pin1: sel.net().VDDA, pin2: "net.AGND" }}
+        connections={{ pin1: "net.VDDA", pin2: "net.AGND" }}
+        maxDecouplingTraceLength={10}
+        {...factoryAs7331.C2}
       />
       <resistor
         name="R7"
-        resistance="33k"
-        footprint="0402"
+        resistance="3.3M"
         schX={-2.15}
         schY={0.2}
         schRotation={-90}
-        layer="bottom"
-        pcbRotation={90}
-        connections={{ pin2: "net.AGND" }}
+        connections={{ pin1: "net.AGND", pin2: "net.AS7331_N_8" }}
+        {...factoryAs7331.R7}
       />
 
       <solderjumper
         name="PWR"
         bridgedPins={[["1", "2"]]}
-        footprint="solderjumper2_bridged12_pw0.66_pl1.270_p1"
-        layer="bottom"
         schX={10.5}
         schY={2.25}
         schRotation={90}
-        pcbRotation={-90}
-        connections={{ pin2: sel.net.V3_3 }}
+        connections={{ pin1: "net.AS7331_N_7", pin2: "net.V3_3" }}
+        {...factoryAs7331.PWR}
+        doNotPlace
+        pinCount={2}
       />
       <resistor
         name="R5"
         resistance="2.2k"
-        footprint="0402"
         schX={10.5}
         schY={0.95}
         schRotation={90}
-        layer="bottom"
-        pcbRotation={90}
-        connections={{ pin1: "D1.pin1", pin2: "PWR.pin1" }}
+        connections={{ pin1: "net.AS7331_N_9", pin2: "net.AS7331_N_7" }}
+        {...factoryAs7331.R5}
       />
       <led
         name="D1"
+        pinLabels={{ pin1: ["cathode", "neg"], pin2: ["anode", "pos"] }}
+        supplierPartNumbers={{ jlcpcb: ["C6390388"] }}
         color="red"
-        footprint="0603"
         schX={10.5}
         schY={-0.4}
         schRotation={-90}
-        pcbX={6.2}
-        pcbY={3}
-        layer="bottom"
-        pcbRotation={90}
-        connections={{ pin2: "net.DGND" }}
+        connections={{ pin2: "net.AS7331_N_9", pin1: "net.GND" }}
+        {...factoryAs7331.D1}
       />
 
       <schematicrect
@@ -290,40 +289,40 @@ export default () => {
       <schematictext
         text="UV A/B/C Sensor"
         schX={0.2}
-        schY={5.2}
+        schY={5.45}
         fontSize={0.5}
       />
       <schematictext
         text="Voltage Range:"
-        schX={-1.25}
+        schX={-1.05}
         schY={3.2}
         color="gray"
         fontSize={0.2}
       />
       <schematictext
         text="2.7-3.6V"
-        schX={-1.25}
+        schX={-1.05}
         schY={2.95}
         color="gray"
         fontSize={0.2}
       />
       <schematictext
         text="Cut I2C jumper"
-        schX={2.7}
+        schX={3.4}
         schY={4.95}
         color="gray"
         fontSize={0.2}
       />
       <schematictext
         text="to remove pull-ups"
-        schX={2.7}
+        schX={3.4}
         schY={4.7}
         color="gray"
         fontSize={0.2}
       />
       <schematictext
         text="from the I2C lines"
-        schX={2.7}
+        schX={3.4}
         schY={4.45}
         color="gray"
         fontSize={0.2}
@@ -397,14 +396,14 @@ export default () => {
       />
       <schematictext
         text="Qwiic Vert"
-        schX={-4.95}
+        schX={-5.5}
         schY={-5.95}
         color="gray"
         fontSize={0.18}
       />
       <schematictext
         text="Qwiic Vert"
-        schX={-3.0}
+        schX={-3.1}
         schY={-5.95}
         color="gray"
         fontSize={0.18}
@@ -443,8 +442,41 @@ export default () => {
         pcbRotation={-90}
       />
 
-      <hole name="H1" diameter={3.3048} pcbX={-10} pcbY={-3.81} />
-      <hole name="H2" diameter={3.3048} pcbX={10} pcbY={-3.81} />
+      <hole name="H1" diameter={3.048} pcbX={-10.16} pcbY={-3.81} />
+      <hole name="H2" diameter={3.048} pcbX={10.16} pcbY={-3.81} />
+      {/* Factory fiducials are copper marks, not assembled components. */}
+      <smtpad
+        shape="circle"
+        radius={0.3175}
+        pcbX={-7.874}
+        pcbY={5.588}
+        layer="top"
+        noSolderPaste
+      />
+      <smtpad
+        shape="circle"
+        radius={0.3175}
+        pcbX={11.811}
+        pcbY={-5.461}
+        layer="top"
+        noSolderPaste
+      />
+      <smtpad
+        shape="circle"
+        radius={0.3175}
+        pcbX={-7.874}
+        pcbY={5.588}
+        layer="bottom"
+        noSolderPaste
+      />
+      <smtpad
+        shape="circle"
+        radius={0.3175}
+        pcbX={11.811}
+        pcbY={-5.461}
+        layer="bottom"
+        noSolderPaste
+      />
     </board>
   )
 }

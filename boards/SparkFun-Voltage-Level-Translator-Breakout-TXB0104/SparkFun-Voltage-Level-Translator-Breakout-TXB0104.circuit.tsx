@@ -73,6 +73,7 @@ export default () => (
     />
     <pinheader
       name="JP1"
+      allowOffBoard
       doNotPlace
       pinCount={7}
       cadModel={null}
@@ -143,6 +144,7 @@ export default () => (
       pcbX={0}
       pcbY={7.62}
       pcbRotation={270}
+      doNotPlace
     />
     <schematictext
       text="OE"
@@ -181,6 +183,7 @@ export default () => (
     />
     <pinheader
       name="JP2"
+      allowOffBoard
       doNotPlace
       pinCount={7}
       schFacingDirection="left"

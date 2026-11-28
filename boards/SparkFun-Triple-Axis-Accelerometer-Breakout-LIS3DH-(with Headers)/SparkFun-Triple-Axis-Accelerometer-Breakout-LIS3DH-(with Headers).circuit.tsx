@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { LIS3DHTR } from "./LIS3DH"
 import { sel } from "tscircuit"
 
@@ -57,6 +58,7 @@ export default () => (
     />
     <capacitor
       name="C2"
+      maxDecouplingTraceLength={12}
       capacitance="10uF"
       footprint="cap0603"
       pcbX={4.064}
@@ -79,25 +81,20 @@ export default () => (
     <resistor
       name="R2"
       resistance="4.7k"
-      footprint="0603"
-      pcbY={2.921}
-      pcbX={-1.905}
-      pcbRotation={180}
       schX={5.5}
       schY={1.8}
       schRotation={90}
       connections={{ pin1: sel.U1.pin6 }}
+      {...factoryFootprints.R2}
     />
     <resistor
       name="R3"
       resistance="10k"
-      footprint="0603"
-      pcbY={2.794}
-      pcbX={4.318}
       schX={7.5}
       schY={1}
       schRotation={90}
       connections={{ pin1: sel.JP3.pin2, pin2: sel.net.VCC }}
+      {...factoryFootprints.R3}
     />
     <resistor
       name="R4"
@@ -117,6 +114,7 @@ export default () => (
       schWidth={0.7}
       pinCount={6}
       name="JP1"
+      allowOffBoard
       schHeight={1.5}
       pcbRotation={180}
       schPinStyle={{
@@ -161,6 +159,7 @@ export default () => (
         jlcpcb: ["C37208"],
       }}
       name="JP2"
+      allowOffBoard
       schHeight={1.5}
       pcbRotation={180}
       schPinStyle={{
@@ -205,6 +204,7 @@ export default () => (
       pcbRotation={-90}
       pcbY={0.058}
       footprint="solderjumper2_pw0.635_ph1.27_p0.9"
+      doNotPlace
     />
     <solderjumper
       name="JP4"
@@ -220,8 +220,9 @@ export default () => (
       pcbRotation={180}
       pcbX={-4.623}
       pcbY={-1.651}
-      bridgedPins={[["1"], ["2"], ["3"]]}
+      bridgedPins={[["1", "2", "3"]]}
       footprint="solderjumper3_bridged123_pw0.635_ph1.27_p0.9"
+      doNotPlace
     />
 
     <hole diameter={3.302} pcbX={-8.89} />

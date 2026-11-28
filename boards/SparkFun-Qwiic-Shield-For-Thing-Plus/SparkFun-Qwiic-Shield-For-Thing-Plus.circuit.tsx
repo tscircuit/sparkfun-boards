@@ -35,8 +35,8 @@ export default () => (
     <solderjumper
       name="I2C"
       pinCount={3}
-      footprint="solderjumper3_bridged12_pl1.27_pw0.635_p1"
-      bridgedPins={[["1"], ["2"], ["3"]]}
+      footprint="solderjumper3_p0.8128_pw0.635_ph1.27"
+      bridgedPins={[]}
       schX={-7.85}
       schY={3.7}
       schRotation={180}
@@ -47,6 +47,7 @@ export default () => (
         pin1: sel.R1.pin2,
         pin3: sel.R2.pin2,
       }}
+      doNotPlace
     />
 
     <resistor

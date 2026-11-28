@@ -63,16 +63,14 @@ const MotionSensor = () => (
     <solderjumper
       name="JP1"
       pinCount={3}
-      bridgedPins={[
-        ["1", "2"],
-        ["2", "3"],
-      ]}
+      bridgedPins={[["1", "2", "3"]]}
       footprint="solderjumper3_bridged123_p1.041_pw0.660_ph1.270"
       layer="bottom"
       schY={2}
       schX={2.5}
       schRotation={180}
       pcbY="-3.81"
+      doNotPlace
     />
     <resistor
       resistance="2.2k"
@@ -169,6 +167,7 @@ const MotionSensor = () => (
       connections={{
         pin2: "D1.pin1",
       }}
+      doNotPlace
     />
     <netlabel
       schX={6.5}
@@ -199,6 +198,7 @@ const MotionSensor = () => (
       pcbX="10.16"
       pcbY="3.81"
       layer="bottom"
+      doNotPlace
     />
     <resistor
       resistance="10k"
@@ -240,6 +240,7 @@ const MotionSensor = () => (
       pcbY={0}
       pcbRotation={0}
       layer="bottom"
+      doNotPlace
     />
     <resistor
       resistance="10k"
@@ -339,6 +340,7 @@ const MotionSensor = () => (
     <pinheader
       doNotPlace
       name="J3"
+      allowOffBoard
       pinCount={6}
       footprint="pinrow6__p2.54_id1.016_od1.88_nosquareplating"
       gender="female"

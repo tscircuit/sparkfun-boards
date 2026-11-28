@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { RedLedSymbol } from "./imports/RedLedSymbol"
 import { Fragment } from "react"
 import { SM04B_SRSS_TB_LF__SN_ } from "./imports/SM04B_SRSS_TB_LF__SN_"
@@ -149,6 +150,7 @@ export default function SparkFunCurrentSensorINA237() {
         bridgedPins={[["1", "2"]]}
         pinCount={2}
         connections={{ pin1: sel.net().LED_JP, pin2: sel.net.VCC }}
+        doNotPlace
       />
       <solderjumper
         name="JP2"
@@ -168,6 +170,7 @@ export default function SparkFunCurrentSensorINA237() {
           pin2: sel.net.VCC,
           pin3: sel.net().I2C_SCL_PU,
         }}
+        doNotPlace
       />
       <solderjumper
         name="JP7"
@@ -182,14 +185,12 @@ export default function SparkFunCurrentSensorINA237() {
         schRotation={0}
         pinCount={2}
         connections={{ pin1: sel.net().VBUS, pin2: sel.net().IN_POS }}
+        allowOffBoard
+        doNotPlace
       />
 
       <INA237AIDGSR
         name="U2"
-        pcbX={0.0}
-        pcbY={-2.2225}
-        pcbRotation={0}
-        layer="top"
         schSectionName="sensor"
         schX={5}
         schY={5}
@@ -205,10 +206,12 @@ export default function SparkFunCurrentSensorINA237() {
           pin9: sel.net().IN_NEG,
           pin10: sel.net().IN_POS,
         }}
+        {...factoryFootprints.U2}
       />
 
       <SM04B_SRSS_TB_LF__SN_
         name="J1"
+        allowOffBoard
         schWidth={1.3}
         schPinArrangement={{
           leftSide: {
@@ -238,6 +241,7 @@ export default function SparkFunCurrentSensorINA237() {
       />
       <SM04B_SRSS_TB_LF__SN_
         name="J2"
+        allowOffBoard
         schWidth={1.3}
         schPinArrangement={{
           leftSide: {
@@ -366,6 +370,7 @@ export default function SparkFunCurrentSensorINA237() {
         bridgedPins={[["1", "2"]]}
         pinCount={2}
         connections={{ pin1: sel.net.GND, pin2: sel.net().A1 }}
+        doNotPlace
       />
       <solderjumper
         name="JP5"
@@ -381,6 +386,7 @@ export default function SparkFunCurrentSensorINA237() {
         bridgedPins={[["1", "2"]]}
         pinCount={2}
         connections={{ pin1: sel.net.GND, pin2: sel.net().A0 }}
+        doNotPlace
       />
 
       <resistor
@@ -425,6 +431,7 @@ export default function SparkFunCurrentSensorINA237() {
         bridgedPins={[["1", "2"]]}
         pinCount={2}
         connections={{ pin1: sel.net().SHUNT, pin2: sel.net().IN_POS }}
+        doNotPlace
       />
 
       <resistor
@@ -458,7 +465,9 @@ export default function SparkFunCurrentSensorINA237() {
         connections={{ pin1: sel.net.GND, pin2: sel.net().LED_D1 }}
       />
       <jumper
+        doNotPlace
         name="J3"
+        allowOffBoard
         footprint="pinrow5_p2.54_id1.016_od1.8796_nosquareplating_nopinlabels"
         pcbX={0}
         pcbY={-11.43}

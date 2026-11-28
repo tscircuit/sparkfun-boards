@@ -424,6 +424,7 @@ export default () => {
         pcbY={10.16}
         layer="bottom"
         connections={{ pin1: sel.net().IO16, pin2: sel.net().RESET }}
+        doNotPlace
       />
 
       {/* ======================= Headers ======================= */}
@@ -431,6 +432,7 @@ export default () => {
       <pinheader
         doNotPlace
         name="J2"
+        allowOffBoard
         gender="female"
         pinCount={8}
         footprint="pinrow8_p2.54_id1.016_od1.8796_nosquareplating_doublesidedpinlabel"
@@ -472,6 +474,7 @@ export default () => {
       <pinheader
         doNotPlace
         name="J1"
+        allowOffBoard
         gender="female"
         pinCount={6}
         footprint="pinrow6_p2.54_id1.016_od1.8796_nosquareplating_doublesidedpinlabel"

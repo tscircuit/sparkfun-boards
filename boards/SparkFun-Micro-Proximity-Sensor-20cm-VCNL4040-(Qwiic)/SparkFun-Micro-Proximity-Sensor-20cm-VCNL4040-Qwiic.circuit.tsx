@@ -166,6 +166,7 @@ export default () => (
       pcbY={1.915}
       pcbRotation={0}
       layer="bottom"
+      doNotPlace
     />
 
     <resistor
@@ -203,6 +204,7 @@ export default () => (
       pcbY={-1.895}
       pcbRotation={0}
       layer="bottom"
+      doNotPlace
     />
     <netlabel
       net="V3_3"
@@ -281,6 +283,7 @@ export default () => (
 
     <jumper
       name="J1"
+      allowOffBoard
       schWidth={0.45}
       schX={2.2}
       schY={-6}
@@ -293,6 +296,7 @@ export default () => (
         leftSide: { direction: "top-to-bottom", pins: ["pin1"] },
       }}
       connections={{ pin1: "net.INT" }}
+      doNotPlace
     />
     <schematictext
       text="J1"

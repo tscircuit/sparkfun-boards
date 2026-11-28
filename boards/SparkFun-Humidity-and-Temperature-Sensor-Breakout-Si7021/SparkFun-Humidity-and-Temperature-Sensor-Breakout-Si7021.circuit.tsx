@@ -33,6 +33,7 @@ export default () => (
         },
       }}
       name="JP1"
+      allowOffBoard
       manufacturerPartNumber="M04PTH"
       footprint="pinrow4_id1mm_od1.88,,_pinlabeltextalignright_pinlabelorthogonal_pinlabelverticallyinverted_doublesidedpinlabel"
       schDirection="left"
@@ -69,6 +70,7 @@ export default () => (
       pcbY={-0.8}
       cadModel={null}
       connections={{ pin3: sel.R1.pin2, pin1: sel.R2.pin2 }}
+      doNotPlace
     />
     <schematictext
       text="7-bit I2C Address is 0x40"

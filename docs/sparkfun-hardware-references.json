@@ -1,0 +1,1575 @@
+[
+  {
+    "board": "SparkFun-Air-Velocity-Sensor-Breakout-FS3000-1005",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-air-velocity-sensor-breakout-fs3000-1005-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Air_Velocity_Sensor_FS3000_Qwiic/blob/a79ea391757d5452738816461a08b6070625e795/Hardware/SparkFun_Qwiic_FS3000.brd",
+    "commit": "a79ea391757d5452738816461a08b6070625e795",
+    "sha256": "8e9ab56c6eebb1043a72a061605e7acdb195f0b565485d794f33500a6649255b",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Air-Velocity-Sensor-Breakout-FS3000-1015",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-air-velocity-sensor-breakout-fs3000-1015-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Air_Velocity_Sensor_FS3000_Qwiic/blob/a79ea391757d5452738816461a08b6070625e795/Hardware/SparkFun_Qwiic_FS3000.brd",
+    "commit": "a79ea391757d5452738816461a08b6070625e795",
+    "sha256": "8e9ab56c6eebb1043a72a061605e7acdb195f0b565485d794f33500a6649255b",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Altitude-Pressure-Sensor-Breakout-MPL3115A2",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-altitude-pressure-sensor-breakout-mpl3115a2.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/MPL3115A2_Breakout/blob/a7af6a282e4e05d55e056c1bc879c3bab03bd3d7/hardware/MPL3115A2_breakout.brd",
+    "commit": "a7af6a282e4e05d55e056c1bc879c3bab03bd3d7",
+    "sha256": "6d2783544d5f195a3d9c9c5cbe91f55ecc3868090c20f93d713f7d9901c9cfa0",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -7.62,
+      "dy": -8.89
+    }
+  },
+  {
+    "board": "SparkFun-Ambient-Light-Sensor-Breakout-TEMT6000",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ambient-light-sensor-breakout-temt6000.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Ambient_Light_Sensor_Breakout-TEMT6000/blob/e330459795e7a05b63107fdf66340e42b33b1c33/Hardware/SparkFun_TEMT6000_Breakout-v12.brd",
+    "commit": "e330459795e7a05b63107fdf66340e42b33b1c33",
+    "sha256": "5f9db816deeb6b63a45ec8972c6280e5e6b5bbc061b9841241044e8b244ea745",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -5.08,
+      "dy": -5.08
+    }
+  },
+  {
+    "board": "SparkFun-Ambient-Light-Sensor-VEML6030-(Qwiic)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml6030-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Ambient_Sensor_VEML6030/blob/3bd26752ab454b0edc459a4ec24953aff38f9807/Hardware/SparkFun_Ambient_Light_Sensor_VEML6030.brd",
+    "commit": "3bd26752ab454b0edc459a4ec24953aff38f9807",
+    "sha256": "c9f2c8ff7d9feec095f42df2cb8e4889524ef9d242861575bb3457e8407c1c20",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Ambient-Light-Sensor-VEML7700-(Qwiic)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml7700-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Ambient_Light_Sensor-VEML7700/blob/fcb1508b899984c2c4a1f3df43377ab22e32229c/Hardware/SparkFun_VEML7700.kicad_pcb",
+    "commit": "fcb1508b899984c2c4a1f3df43377ab22e32229c",
+    "sha256": "d88abec2f3ca3314e694587a11872a467ef019a29cba14fdf6aa17d4b7d75e76",
+    "format": "KiCad",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -135.966,
+      "dy": 98.106
+    }
+  },
+  {
+    "board": "SparkFun-Analog-Digital-MUX-Breakout-CD74HC4067",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-analog-digital-mux-breakout-cd74hc4067.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Analog_Digital_MUX_Breakout/blob/f7f2eeb117617e67ab8442edc7ba767d19f0fd75/Hardware/Analog-Digital-Mux-Breakout.brd",
+    "commit": "f7f2eeb117617e67ab8442edc7ba767d19f0fd75",
+    "sha256": "801aac85612c46bd2941977f1febb9f025d41f54f8ccf912b33ae60706d8f408",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -20.32
+    }
+  },
+  {
+    "board": "SparkFun-Atmospheric-Sensor-Breakout-BME280",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-atmospheric-sensor-breakout-bme280.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_BME280_Breakout_Board/blob/91f0c754a30c304afdd3717e64423aaae459d84a/Hardware/SparkFun_BME280_Breakout.brd",
+    "commit": "91f0c754a30c304afdd3717e64423aaae459d84a",
+    "sha256": "40ec150503438dc1be8200f557fa0d89ff1842bc98d29d757f7d38e0d931b3c1",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-Audio-Jack-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-audio-jack-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Audio_Jack_Breakout/blob/f0329895d5650231a612e34d667e27eaddbd1ccb/Hardware/SparkFun_Audio_Jack_Breakout.brd",
+    "commit": "f0329895d5650231a612e34d667e27eaddbd1ccb",
+    "sha256": "ebe65ab9efaac33e60a681a3257789c860aed0c0244d8b9f353c4f09a02c7a88",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.795,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-Breakout-Board-for-XBee-Module",
+    "product_urls": [
+      "https://www.sparkfun.com/breakout-board-for-xbee-module.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/XBee_Module_Breakout_Board/blob/5fea5904f06a562172f03b6a42cb37f4769b4e84/Hardware/SparkFun_XBee-Breakout.brd",
+    "commit": "5fea5904f06a562172f03b6a42cb37f4769b4e84",
+    "sha256": "8c2ab1908fb534c0625eb75868c8e49564cf7ae44e4773358fd033d9e75b3eb1",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -13.0,
+      "dy": -13.0
+    }
+  },
+  {
+    "board": "SparkFun-Buck-Regulator-AP3429A",
+    "product_urls": [
+      "https://www.sparkfun.com/catalog/product/view/id/7517/s/sparkfun-buck-regulator-breakout-3-3v-ap3429a/"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Buck_Regulator_AP3429A/blob/a125e8949eff047fc3e1804eeb9400aac1561eab/Hardware/Buck_Regulator_AP3429A_3V3/Buck_Regulator_AP3429A_3V3.brd",
+    "commit": "a125e8949eff047fc3e1804eeb9400aac1561eab",
+    "sha256": "ea02a5f788f9260b06105157e37955b55e21b8d433354d54cf997b937b94403b",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-CO2-Humidity-And-Temperature-Sensor-SCD40",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-co2-humidity-and-temperature-sensor-scd40-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X/blob/cc7038afb5866ae185909394f119b9622c563c26/Hardware/SCD40/SparkFun_Qwiic_CO2_Sensor_SCD40.brd",
+    "commit": "cc7038afb5866ae185909394f119b9622c563c26",
+    "sha256": "0d3334c64f6ca9c96bd089e0cb96521b182be25b0efe7c6a8bf79258993458ea",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-CO2-Humidity-And-Temperature-Sensor-SCD41",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-co2-humidity-and-temperature-sensor-scd41-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X/blob/cc7038afb5866ae185909394f119b9622c563c26/Hardware/SCD40/SparkFun_Qwiic_CO2_Sensor_SCD40.brd",
+    "commit": "cc7038afb5866ae185909394f119b9622c563c26",
+    "sha256": "0d3334c64f6ca9c96bd089e0cb96521b182be25b0efe7c6a8bf79258993458ea",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Cryptographic-Co-Processor-Breakout-ATECC508A",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-cryptographic-co-processor-breakout-atecc508a-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Cryptographic_Co-Processor_Breakout_ATECC508A_Qwiic/blob/da869f8ba6f81d4b27afae658ca783c68a12dfaa/Hardware/SparkFun_Cryptographic_Co-processor_ATECC508A.brd",
+    "commit": "da869f8ba6f81d4b27afae658ca783c68a12dfaa",
+    "sha256": "e434d8ba6f9358e1785c73b8faaaa22200054bc3600775f5ceaf881aa56a5023",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Current-Sensor-Breakout-ACS723",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-current-sensor-breakout-acs723.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Hall-Effect_Current_Sensor_Breakout-ACS712/blob/332bba49b1037b1ef870a19c0c5bcf1de8561172/Hardware/SparkFun_ACS723_Current_Sensor_Breakout.brd",
+    "commit": "332bba49b1037b1ef870a19c0c5bcf1de8561172",
+    "sha256": "7b6dbc1ff9c5486d11f7dc5a98027bfcb775303da1d12674fc3fa6f4cec444ef",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.065,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-Current-Sensor-INA228-Qwiic",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-current-sensor-ina228-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_INA2XX/blob/313d3e2c03218f00eb5fb051d5594f05c95abecf/Hardware/SparkFun_Qwiic_Current_Sensor_INA2XX.kicad_pcb",
+    "commit": "313d3e2c03218f00eb5fb051d5594f05c95abecf",
+    "sha256": "4bb75d03624b246d78c3fa6a56923357456bc25b7af910122d060379a078f394",
+    "format": "KiCad",
+    "coordinate_transform": {
+      "angle": 180,
+      "dx": 135.966,
+      "dy": -98.10600000000001
+    }
+  },
+  {
+    "board": "SparkFun-Current-Sensor-INA237-Qwiic",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-current-sensor-ina237-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_INA2XX/blob/313d3e2c03218f00eb5fb051d5594f05c95abecf/Hardware/SparkFun_Qwiic_Current_Sensor_INA2XX.kicad_pcb",
+    "commit": "313d3e2c03218f00eb5fb051d5594f05c95abecf",
+    "sha256": "4bb75d03624b246d78c3fa6a56923357456bc25b7af910122d060379a078f394",
+    "format": "KiCad",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -135.966,
+      "dy": 98.106
+    }
+  },
+  {
+    "board": "SparkFun-DE9-Breakout-Female",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-de9-breakout-female.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_DE9_Breakout/blob/3dd5bc58994a4b06040c9c644359ef22d374ceac/Hardware/Female/SparkFun_DE9_Female_Breakout.kicad_pcb",
+    "commit": "3dd5bc58994a4b06040c9c644359ef22d374ceac",
+    "sha256": "7c592158b0616b5c01f1b89f00720424fc37b14c6a11bea9868997f1786a09b7",
+    "format": "KiCad",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -120.904,
+      "dy": 108.585
+    }
+  },
+  {
+    "board": "SparkFun-DE9-Breakout-Male",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-de9-breakout-male.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_DE9_Breakout/blob/3dd5bc58994a4b06040c9c644359ef22d374ceac/Hardware/Female/SparkFun_DE9_Female_Breakout.kicad_pcb",
+    "commit": "3dd5bc58994a4b06040c9c644359ef22d374ceac",
+    "sha256": "7c592158b0616b5c01f1b89f00720424fc37b14c6a11bea9868997f1786a09b7",
+    "format": "KiCad",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -120.904,
+      "dy": 108.585
+    }
+  },
+  {
+    "board": "SparkFun-DeadOn-RTC-Breakout-DS3234",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-deadon-rtc-breakout-ds3234.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/DeadOn_RTC/blob/68b2a58b03e54bfab60e417b4d6fcc42c4dcdc68/Hardware/DeadOn%20RTC%20-%20DS3234%20Breakout-v11.brd",
+    "commit": "68b2a58b03e54bfab60e417b4d6fcc42c4dcdc68",
+    "sha256": "9c5d5d32bfddcaa07ed9495b2db79f1760537b809811d5c61fb2c23e5768e8a7",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-Digital-Compass-HMC6343",
+    "product_urls": ["https://www.sparkfun.com/sparkfun-hmc6343-breakout.html"],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/HMC6343_Breakout/blob/fbf992ea2d4b75a3d542096c5980e1a0421aec73/Hardware/SparkFun_HMC6343_Breakout.brd",
+    "commit": "fbf992ea2d4b75a3d542096c5980e1a0421aec73",
+    "sha256": "87e79e00a8f71ae02e3255256ca4000722a8a15b6d10e4f1c345897089e28f36",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 180,
+      "dx": 10.160000000000002,
+      "dy": 10.159999999999998
+    }
+  },
+  {
+    "board": "SparkFun-Digital-Compass-HMC6343-(Qwiic)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-digital-compass-hmc6343-qwiic.html"
+    ],
+    "status": "native-comparison-incomplete",
+    "note": "Native download returned HTTP 403 and no readable primary CAD was available.",
+    "hardware_repository_url": "https://github.com/sparkfun/SparkFun_Qwiic_Digital_Compass-HMC6343"
+  },
+  {
+    "board": "SparkFun-Digital-Temperature-Sensor-Breakout-TMP102",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-digital-temperature-sensor-breakout-tmp102.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Digital_Temperature_Sensor_Breakout_-_TMP102/blob/3e8ac2bf1ae5071fe913a39adc6083234315c0e5/Hardware/SparkFun_Digital_Temperature_Sensor_Breakout_-_TMP102.brd",
+    "commit": "3e8ac2bf1ae5071fe913a39adc6083234315c0e5",
+    "sha256": "c750c0e2d547f55f9f4f0bf90373f972a7d8cec786ff121ad213468aeaa1c91c",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -7.62,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-ESLOV-to-Qwiic-Bridge",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-eslov-to-qwiic-bridge.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_ESLOV_to_Qwiic_Bridge/blob/a666bf9ff5f64aa4173cf14a91c46ec30a275723/Hardware/SparkFun_ESLOV_to_Qwiic_Bridge.brd",
+    "commit": "a666bf9ff5f64aa4173cf14a91c46ec30a275723",
+    "sha256": "d2dc66f431a2156803f156b5fe438ddc9da78f293f3b4aae05ff57016aa16597",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -11.43,
+      "dy": -4.445
+    }
+  },
+  {
+    "board": "SparkFun-Electret-Microphone-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-electret-microphone-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Electret_Microphone_Breakout/blob/f39d4ec66b6b152b3a87481116fd0ec8f1fbe7fa/Hardware/Electret_Microphone_Breakout.brd",
+    "commit": "f39d4ec66b6b152b3a87481116fd0ec8f1fbe7fa",
+    "sha256": "889b3b8045efa5d69e5068e98960236e97deaf7833f9d18a1c20823766c61368",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -5.08
+    }
+  },
+  {
+    "board": "SparkFun-Fuse-Breakout-Board",
+    "product_urls": ["https://www.sparkfun.com/products/15697"],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun-Fuse-Breakout-Board/blob/526d33c8303134d5639abc017108f413ee883dc2/Hardware/SparkFun%20Fuse%20Breakout%20Board.brd",
+    "commit": "526d33c8303134d5639abc017108f413ee883dc2",
+    "sha256": "e677abd71e489df5b138329442a8340269b383ffd4c80e7abb22e7db22a259e1",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -32.4485,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-GPS-Breakout",
+    "product_urls": ["https://www.sparkfun.com/sparkfun-gps-breakout.html"],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/GPS_Breakout/blob/b696ced9f8d11529084a9f6b1515888b895d4081/Hardware/GPS_Breakout.brd",
+    "commit": "b696ced9f8d11529084a9f6b1515888b895d4081",
+    "sha256": "64c92f6f86c36c106b699cb978aa1534b7ef189d0722495ba779563c8928684f",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -5.08
+    }
+  },
+  {
+    "board": "SparkFun-Grid-EYE-Infrared-Array-Breakout-AMG8833-(Qwiic)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-grid-eye-infrared-array-breakout-amg8833-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Qwiic_GRIDEye/blob/465f70b1e79fbb3b3d0d95e501549b212098c5de/Hardware/Qwiic_Grideye.brd",
+    "commit": "465f70b1e79fbb3b3d0d95e501549b212098c5de",
+    "sha256": "00876447ecaab0c6428761dc424688f02d8bde18dcc41717273eea9c5ff44e63",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-HMC6343-Breakout",
+    "product_urls": ["https://www.sparkfun.com/sparkfun-hmc6343-breakout.html"],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/HMC6343_Breakout/blob/fbf992ea2d4b75a3d542096c5980e1a0421aec73/Hardware/SparkFun_HMC6343_Breakout.brd",
+    "commit": "fbf992ea2d4b75a3d542096c5980e1a0421aec73",
+    "sha256": "87e79e00a8f71ae02e3255256ca4000722a8a15b6d10e4f1c345897089e28f36",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-HSTX-PTH-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-hstx-pth-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_HSTX_PTH_Breakout/blob/48e2aab291a360cfd6449c322a052e6c15edda3d/Hardware/SparkFun_HSTX_PTH_Breakout.kicad_pcb",
+    "commit": "48e2aab291a360cfd6449c322a052e6c15edda3d",
+    "sha256": "612a26c3f67fad86be02e8ee5d69e69a63df1b445f02aac9f848a6aa59f0b796",
+    "format": "KiCad",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -143.0,
+      "dy": 118.0
+    }
+  },
+  {
+    "board": "SparkFun-Haptic-Motor-Driver-DRV2605L",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-haptic-motor-driver-drv2605l.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Haptic_Motor_Driver/blob/a300e3885810ff5475729ed6713678cf1b613451/Hardware/Haptic_Motor_Driver_DRV2605L_v20.brd",
+    "commit": "a300e3885810ff5475729ed6713678cf1b613451",
+    "sha256": "07a3ee9fad3003569ce7c447a21b3fb19174a5c49214beec30ca40df215db1f2",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-Human-Presence-and-Motion-Sensor-STHS34PF80-Qwiic",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-human-presence-and-motion-sensor-sths34pf80-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_Human_Presence_Sensor-STHS34PF80/blob/44ec023fd380eabd9e093a2e3a7bcab193ad5a97/Hardware/1U/SparkFun_Qwiic_Presence_STHS34PF80.brd",
+    "commit": "44ec023fd380eabd9e093a2e3a7bcab193ad5a97",
+    "sha256": "c74f9d36042b7739f5f200ccc82e64a9d15051da54cd3670a3246583ca124e28",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Humidity-Temperature-Sensor-Breakout-HIH6130",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-humidity-and-temperature-sensor-breakout-hih6130.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/HIH6130_Breakout/blob/90fb053f9f53d68abcf899989816d925ec3182c6/Hardware/HIH6130_Breakout.brd",
+    "commit": "90fb053f9f53d68abcf899989816d925ec3182c6",
+    "sha256": "def54ac5577ac4d13d663534d78582328fb18b1928104b0c2606b3c882bd4fd3",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-Humidity-and-Temperature-Sensor-Breakout-Si7021",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-humidity-and-temperature-sensor-breakout-si7021.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Si7021_Breakout/blob/600270f12184879795f2988bb0deacb69ff727e7/Hardware/SparkFun_Si7021_Breakout.brd",
+    "commit": "600270f12184879795f2988bb0deacb69ff727e7",
+    "sha256": "03f4ce932a593b15ba3f559264a69ed6e56219e80dd8babf82e9b445fdc9060f",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -7.62,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-I2C-DAC-Breakout-MCP4725",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-i2c-dac-breakout-mcp4725.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/MCP4725_Breakout/blob/600507712a55c2e390b25905a4c8e9c34372a7d4/Hardware/MCP4725_Breakout.brd",
+    "commit": "600507712a55c2e390b25905a4c8e9c34372a7d4",
+    "sha256": "6c1c7cb3b13ee3b483f6bdccf863ae0d9e3d754e13f0ce9a07a8120b20d80d91",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -7.62,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-I2S-Audio-Breakout-MAX98357A",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-i2s-audio-breakout-max98357a.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/I2S_Audio_Breakout/blob/4b6487e40ee022b4924a7f498bb211c3212f24e1/Hardware/SparkFun_I2S_Audio_Breakout.brd",
+    "commit": "4b6487e40ee022b4924a7f498bb211c3212f24e1",
+    "sha256": "d5d710dc90c1f6d4c875e2056859df070d83242afb8d04b3a8d788e3a236e9fe",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-IR-Array-Breakout-110Degree-FOV-MLX90640",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ir-array-breakout-110-degree-fov-mlx90640-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Qwiic_IR_Array_MLX90640/blob/035dccca8460e6320ef446646534df33f39546f3/Hardware/sparkfun-mlx90640-qwiic-breakout.brd",
+    "commit": "035dccca8460e6320ef446646534df33f39546f3",
+    "sha256": "4b976022692036450684f649e44c8e5252cd0850292490a188aa1573ec4d0f06",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-IR-Array-Breakout-55Degree-FOV-MLX90640",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ir-array-breakout-55-degree-fov-mlx90640-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Qwiic_IR_Array_MLX90640/blob/035dccca8460e6320ef446646534df33f39546f3/Hardware/sparkfun-mlx90640-qwiic-breakout.brd",
+    "commit": "035dccca8460e6320ef446646534df33f39546f3",
+    "sha256": "4b976022692036450684f649e44c8e5252cd0850292490a188aa1573ec4d0f06",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Level-Shifter-8-Channel-TXS0108E",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-level-shifter-8-channel-txs0108e.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/8_channel_level_shifter_TXS0108E/blob/872df217dacca7579f99bbce2fc3ce568ef8cd6f/Hardware/TXS0108%20Breakout.brd",
+    "commit": "872df217dacca7579f99bbce2fc3ce568ef8cd6f",
+    "sha256": "9ad9c8c027a65594333c35de81dcd670009f85ff34416089b275a1ac2eed4123",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -13.97,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Level-Translator-Breakout-PCA9306",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-level-translator-breakout-pca9306.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/PCA9306_Level_Translator_Breakout/blob/900d87cd963127ef8dbb335c340fc24a5815aa8b/Hardware/SparkFun_Level_Translator_PCA9306.brd",
+    "commit": "900d87cd963127ef8dbb335c340fc24a5815aa8b",
+    "sha256": "bf2ffa8dcf3e10f98e833dc5d25452a6f2aa58364b0f1598e21af37a5ff215c3",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -9.525,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Line-Sensor-Breakout-QRE1113-Analog",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-line-sensor-breakout-qre1113-analog.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/QRE1113_Line_Sensor-Analog/blob/1671498b31a63009afdcaf7832a2de51793f45f2/Hardware/QRE1113%20Line%20Sensor%20Breakout%20-%20Analog.brd",
+    "commit": "1671498b31a63009afdcaf7832a2de51793f45f2",
+    "sha256": "ac6968e743283e9ae96fa28f0716d3bde0c03b757c72ffc377881cb58ca878f3",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -3.81,
+      "dy": -6.985
+    }
+  },
+  {
+    "board": "SparkFun-Line-Sensor-Breakout-QRE1113-Digital",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-line-sensor-breakout-qre1113-digital.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/QRE1113_Line_Sensor_Breakout-Digital/blob/860441f835f2596b8203bd810d9d479497e8076b/Hardware/SparkFun_QRE1113_Line_Sensor_Breakout_Digital.brd",
+    "commit": "860441f835f2596b8203bd810d9d479497e8076b",
+    "sha256": "6a1db40c3e866c7013ac8047468a52f775ecbcbbaef2eca576d971d31052e91b",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -3.81,
+      "dy": -6.985
+    }
+  },
+  {
+    "board": "SparkFun-Logic-Level-Converter-Bi-Directional",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-logic-level-converter-bi-directional.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Logic_Level_Bidirectional/blob/5abaf6fa3b2a42696c7ace98af2d68c9b5e9780c/Hardware/Logic_Level_Bidirectional.brd",
+    "commit": "5abaf6fa3b2a42696c7ace98af2d68c9b5e9780c",
+    "sha256": "82c89bc097be922ff3b3eda6a389665d36164efcf1ea9ace4130a184c2082b69",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -7.62,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Micro-Proximity-Sensor-20cm-VCNL4040-(Qwiic)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-micro-proximity-sensor-20cm-vcnl4040-qwiic.html"
+    ],
+    "status": "native-comparison-incomplete",
+    "note": "Native download returned HTTP 403 and no readable primary CAD was available."
+  },
+  {
+    "board": "SparkFun-Mini-Linear-3D-Hall-Effect-Sensor",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-mini-linear-3d-hall-effect-sensor-tmag5273-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_Hall_Effect_Sensor_TMAG5273/blob/d07050cddc7b813a3a273d384f90ada5aa5a642f/Hardware/Mini/Qwiic_Hall_Effect_Sensor_TMAG5273_Mini.brd",
+    "commit": "d07050cddc7b813a3a273d384f90ada5aa5a642f",
+    "sha256": "f1ef9280d0fa7d0e7779c1d5ffcfdcab5cce3f26b656df01c6d9248f7986d3ec",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Mini-Spectral-UV-Sensor-AS7331-(Qwiic)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-mini-spectral-uv-sensor-as7331-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Spectral_UV_Sensor_AS7331/blob/b1354e6939ff35adc6eac51b0e038a8428328bf9/Hardware/Qwiic_Mini/SparkFun_Qwiic_Mini_UV_Sensor_AS7331.brd",
+    "commit": "b1354e6939ff35adc6eac51b0e038a8428328bf9",
+    "sha256": "04d38384ccb9ee222978faa438c38416a9f39accf765fea1e8b3d6ca1316cd59",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Multiplexer-Breakout-8-Channel-74HC4051",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-multiplexer-breakout-8-channel-74hc4051.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/74HC4051_8-Channel_Mux_Breakout/blob/937d5446a825fcf739dcea2c65fb4e66cd9fd62f/Hardware/SparkFun-74HC4051-8-Channel-Mux-Breakout.brd",
+    "commit": "937d5446a825fcf739dcea2c65fb4e66cd9fd62f",
+    "sha256": "4005b7cbb6652c2b38402d8d6accb0fe260728bf81bd0086a54f780a6d578e29",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -13.97
+    }
+  },
+  {
+    "board": "SparkFun-Opto-isolator-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-opto-isolator-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Opto_Isolator_Breakout/blob/5839357ed6eb03c9b6c7b98027e3b57cda86b911/Hardware/SparkFun_Opto_Isolator_Breakout.brd",
+    "commit": "5839357ed6eb03c9b6c7b98027e3b57cda86b911",
+    "sha256": "bbb0eb6136f3a7691a3ef931f4ba03c051eef671ed7a94c8fe344f7ca0fda045",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -7.62,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Pressure-Sensor-Breakout-MS5803-14BA",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-pressure-sensor-breakout-ms5803-14ba.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/MS5803-14BA_Breakout/blob/4f72121457353f63862a62aab7316d7b74ce94d1/Hardware/SparkFun_MS5803-14BA_Breakout.brd",
+    "commit": "4f72121457353f63862a62aab7316d7b74ce94d1",
+    "sha256": "ea4fdbb5d35926808256912c77625c266208abba31b55c65607978c79d05f015",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -8.89
+    }
+  },
+  {
+    "board": "SparkFun-Proximity-Sensor-Breakout-20cm-VCNL4040-(Qwiic)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-proximity-sensor-breakout-20cm-vcnl4040-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Qwiic_Proximity_Sensor/blob/af01991774b84238a18030e7f02f67c530ec456c/Hardware/Qwiic%20Proximity%20Sensor%20-%20VCNL4040.brd",
+    "commit": "af01991774b84238a18030e7f02f67c530ec456c",
+    "sha256": "cc03e494959d2951093f3621fd7b1702219af076d48c596a0a11a0c274ed9baa",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-MicroPressure-Sensor",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-qwiic-micropressure-sensor.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/MicroPressure_Sensor/blob/8dbe741d6e9372edd12e93c4f34f845914d4b4b4/Hardware/SparkFun_MicroPressure_Sensor.brd",
+    "commit": "8dbe741d6e9372edd12e93c4f34f845914d4b4b4",
+    "sha256": "30943a1915c9292524e86fd2e149895d0986dbd8e9352348d240aa1b6b0a1b42",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-Mini-dToF-Imager-TMF8820",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-qwiic-mini-dtof-imager-tmf8820.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_dTof-TMF882X/blob/740270a20d78007335bffadc37cc784e1ea64e54/Hardware/TMF8821_Mini/SparkFun_dToF-TMF8821_Mini.brd",
+    "commit": "740270a20d78007335bffadc37cc784e1ea64e54",
+    "sha256": "ec01f6f2253a1317c0da3f774afac5f6077c6776fefa67f835863defb4b7d728",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-Mini-dToF-Imager-TMF8821",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-qwiic-mini-dtof-imager-tmf8821.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_dTof-TMF882X/blob/740270a20d78007335bffadc37cc784e1ea64e54/Hardware/TMF8821_Mini/SparkFun_dToF-TMF8821_Mini.brd",
+    "commit": "740270a20d78007335bffadc37cc784e1ea64e54",
+    "sha256": "ec01f6f2253a1317c0da3f774afac5f6077c6776fefa67f835863defb4b7d728",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-MultiPort",
+    "product_urls": ["https://www.sparkfun.com/sparkfun-qwiic-multiport.html"],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Qwiic_MultiPort/blob/1642f0465f6c0009816cd416eacbf85d05a7cb45/Hardware/Qwiic_MultiPort.brd",
+    "commit": "1642f0465f6c0009816cd416eacbf85d05a7cb45",
+    "sha256": "4fe86118b47a243ab42c4123536a0d025f585003805088b069766a647dc93b1e",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-Shield-For-Thing-Plus",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-qwiic-shield-for-thing-plus.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Qwiic_Shield_for_Thing_Plus/blob/26523aafaf95794cf9267ab92b335a4eb9c39a33/Hardware/Qwiic_Shield_for_Thing_Plus.brd",
+    "commit": "26523aafaf95794cf9267ab92b335a4eb9c39a33",
+    "sha256": "f64bee8b7797f8b429ffa1ca66e04d521d8ecb1faf2fe930b594be8687882576",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -11.43,
+      "dy": -25.4
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-ToF-Imager-VL53L5CX",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-qwiic-tof-imager-vl53l5cx.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_ToF_Imager_VL53L5CX/blob/19e97f0da7e9000c6e4a611269aca6bcc13f093f/Hardware/SparkFun%20Qwiic%20ToF%20Imager%20-%20VL53L5CX.brd",
+    "commit": "19e97f0da7e9000c6e4a611269aca6bcc13f093f",
+    "sha256": "faae42161407e7b66334034c36b7aa976c2a69f768b5b5fd1c17d9e606b2af30",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-dToF-Imager-TMF8820",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-qwiic-dtof-imager-tmf8820.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_dTof-TMF882X/blob/740270a20d78007335bffadc37cc784e1ea64e54/Hardware/TMF8820/SparkFun_dToF-TMF8820.brd",
+    "commit": "740270a20d78007335bffadc37cc784e1ea64e54",
+    "sha256": "ce2672ea688fb0b3d9e82a1a6c4b8df23682f7ad103a7024476274df5f09323b",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Qwiic-dToF-Imager-TMF8821",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-qwiic-dtof-imager-tmf8821.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Qwiic_dTof-TMF882X/blob/740270a20d78007335bffadc37cc784e1ea64e54/Hardware/TMF8820/SparkFun_dToF-TMF8820.brd",
+    "commit": "740270a20d78007335bffadc37cc784e1ea64e54",
+    "sha256": "ce2672ea688fb0b3d9e82a1a6c4b8df23682f7ad103a7024476274df5f09323b",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-RFID-Reader-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-rfid-reader-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/RFID_Reader_Breakout/blob/9db9110ae20f114ab58c5dd117d58dd7b789db52/hardware/RFID_Breakout.brd",
+    "commit": "9db9110ae20f114ab58c5dd117d58dd7b789db52",
+    "sha256": "f31cdd61ddcdc6977ebe66c3aeea3003aa16e6c494baeb9af80f7b793013957f",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": 0.0,
+      "dy": 0.0
+    }
+  },
+  {
+    "board": "SparkFun-RFM69-Breakout-915MHz",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-rfm69-breakout-915mhz.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/RFM69HCW_Breakout/blob/bbdeb90abd7d484141efe302b7735fe7d42c3550/hardware/RFM69HCW_BOB.brd",
+    "commit": "bbdeb90abd7d484141efe302b7735fe7d42c3550",
+    "sha256": "99b27b7491ea6f200b42e5cadc26512eede00b5cf7fc9273f52a5ac32cf1691f",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -13.97,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-RGB-LED-Breakout-WS2812B",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-rgb-led-breakout-ws2812b.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/WS2812_Breakout/blob/69adc6bc2ae11e0c0927bf4de276b244ab4bcd0e/Hardware/SparkFunws2812bBreakout.brd",
+    "commit": "69adc6bc2ae11e0c0927bf4de276b244ab4bcd0e",
+    "sha256": "6445dba001a8d593432aaf3131e787c4ce92b76b98955809a871d45b71109ca0",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-RGB-Light-Sensor-ISL29125",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-rgb-light-sensor-isl29125.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/ISL29125_Breakout/blob/a26e23664798f84d4ce64917dc32305ea03efe16/Hardware/SparkFun_ISL29125_Breakout.brd",
+    "commit": "a26e23664798f84d4ce64917dc32305ea03efe16",
+    "sha256": "9c40d52b4345d2ebe63d2c04fa8d7a0840c9d0b24488638fa49be35ccec48b09",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -8.255
+    }
+  },
+  {
+    "board": "SparkFun-RGB-and-Gesture-Sensor",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-rgb-and-gesture-sensor-apds-9960.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor/blob/e57ce38906a4fe9676d8a9ff8b62c596602374c3/Hardware/SparkFun_APDS-9960_RGB_and_Gesture_Sensor.brd",
+    "commit": "e57ce38906a4fe9676d8a9ff8b62c596602374c3",
+    "sha256": "38c4e21b21ae176b6319ce505f42ec3f502771d57404a8b5c68ad6c071a107fa",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -7.62,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-RJ45-MagJack-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-rj45-magjack-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/MagJack_Breakout/blob/66261e02352ee2b9b80ca38055625bc295e3a9e8/Hardware/MagJack_Breakout.brd",
+    "commit": "66261e02352ee2b9b80ca38055625bc295e3a9e8",
+    "sha256": "bb233c9dfd17e3a769f9deb18f4d2ac3cfe0fde1209652d8c9fd83121148375a",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -16.51,
+      "dy": -11.43
+    }
+  },
+  {
+    "board": "SparkFun-RS232-Breakout",
+    "product_urls": ["https://www.sparkfun.com/sparkfun-rs232-breakout.html"],
+    "status": "native-comparison-incomplete",
+    "note": "Linked repository returned 404 and native ZIP returned 403. Published schematic PDF was readable; it specifies ST3222B, while the pre-existing conversion uses SP3223EEY. Physical CAD/BOM equivalence is not established.",
+    "hardware_repository_url": "https://github.com/sparkfun/SparkFun_RS232_Breakout"
+  },
+  {
+    "board": "SparkFun-RedBot-Buzzer",
+    "product_urls": ["https://www.sparkfun.com/sparkfun-redbot-buzzer.html"],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/RedBot_Buzzer/blob/7350bc2147a993451c2c33e246287812646325ae/Hardware/RedBot_Buzzer.brd",
+    "commit": "7350bc2147a993451c2c33e246287812646325ae",
+    "sha256": "4670e2664a90e2d9ba19b381f571986de9a6e389f12526a93a86794e71633bfb",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -8.89
+    }
+  },
+  {
+    "board": "SparkFun-RedBot-Sensor-Line-Follower",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/RedBot_Line_Sensor/blob/81f44b0843601dd5127585ba34b0852fb47d67b0/Hardware/RedBot_Line_Sensor.brd",
+    "commit": "81f44b0843601dd5127585ba34b0852fb47d67b0",
+    "sha256": "ef27a5ead43e36c45f97257ebb01fce0d7d3767e9c26e1605952d276a9c81618",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -3.81,
+      "dy": -12.065
+    }
+  },
+  {
+    "board": "SparkFun-Roller-Encoder-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-roller-encoder-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Roller_Encoder_Breakout/blob/9aeb5e878ea6ae5c3becabfbdb2607528404c4b3/Hardware/SparkFun_Roller_Encoder_Breakout.kicad_pcb",
+    "commit": "9aeb5e878ea6ae5c3becabfbdb2607528404c4b3",
+    "sha256": "3086590581f2c33fc646f8a5c5e9ffaeeec12ba7d31b31e0afb8c414d5260ff5",
+    "format": "KiCad",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -147.95499999999998,
+      "dy": 104.775
+    }
+  },
+  {
+    "board": "SparkFun-SD-Card-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-sd-mmc-card-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SD-MMC_Breakout/blob/d472cfaa8c39cf9efc94f010e50b85bc87eefc7b/Hardware/SD_MMC%20Breakout-v20.brd",
+    "commit": "d472cfaa8c39cf9efc94f010e50b85bc87eefc7b",
+    "sha256": "d45a574a7c39e9aefa9bf25a571e81dc03e0f15a0356ce900266f90ec3c64276",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -19.685,
+      "dy": -16.509999999999998
+    }
+  },
+  {
+    "board": "SparkFun-SIM-Card-Socket-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-sim-card-socket-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SIM_Card_Breakout/blob/ca5330d0c52aa922f0603089b6d483829366b7a7/Hardware/Sim_Breakout.brd",
+    "commit": "ca5330d0c52aa922f0603089b6d483829366b7a7",
+    "sha256": "f14299cafc7164fdab0e84cc0e095e9b620e7b85b405db6a8e975a9099ed1338",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -15.621
+    }
+  },
+  {
+    "board": "SparkFun-SOIC-to-DIP-Adapter-20-Pin",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-soic-to-dip-adapter-20-pin.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SOIC20-DIP_Adapter/blob/497d77286f9ed648a4d0e7012a4249d7699c4daa/Hardware/SparkFun_SOIC20_Adapter_v10.brd",
+    "commit": "497d77286f9ed648a4d0e7012a4249d7699c4daa",
+    "sha256": "4d9c1adca8a1d673187aa82b9c3f6c735cc174a3b0b175e1d2b77a089a6ac2a5",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-SOIC-to-DIP-Adapter-28-Pin",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-soic-to-dip-adapter-28-pin.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SOIC28-DIP_Adapter/blob/10551d93fd8df43176fea67b3461998400cf0689/Hardware/SparkFun_SOIC28-DIP-Adapter-v10.brd",
+    "commit": "10551d93fd8df43176fea67b3461998400cf0689",
+    "sha256": "c40d3934476dfcb78a5532d2accf51a2ffc1de2f353a43ec6d23c4172825df4e",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -17.78
+    }
+  },
+  {
+    "board": "SparkFun-SOIC-to-DIP-Adapter-8-Pin",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-soic-to-dip-adapter-8-pin.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SOIC8-DIP_Adapter/blob/d66a7341f08b11a1671031dfddfaf9ac607b7688/Documentation/SparkFun_SOIC8-DIP-Adapter-Dimensions.brd",
+    "commit": "d66a7341f08b11a1671031dfddfaf9ac607b7688",
+    "sha256": "e62294f405aeb20c0d3b5dad1ce161d8193f9374d8d3b1436b1baac00987c5f4",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.414,
+      "dy": -10.414
+    }
+  },
+  {
+    "board": "SparkFun-SOT23-DIP-Adapter-v10",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-sot23-to-dip-adapter.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SOT23_DIP_Adapter/blob/1f63fc1de420be96a14e310b6c1b1e2e89500cc0/Hardware/SparkFun_SOT23-DIP-Adapter-v10.brd",
+    "commit": "1f63fc1de420be96a14e310b6c1b1e2e89500cc0",
+    "sha256": "ddeee3c79a9e18f576324ebc28000d482118a443c5c2d85226d7b3a5d5d5db05",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -5.08,
+      "dy": -3.81
+    }
+  },
+  {
+    "board": "SparkFun-SSOP-to-DIP-Adapter-16-Pin",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ssop-to-dip-adapter-16-pin.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SSOP-DIP_Adapter_16-Pin/blob/1c74f8e2b546ddc2cc1b15d7dc272140229de54b/Hardware/SparkFun_SSOP16_Breakout.brd",
+    "commit": "1c74f8e2b546ddc2cc1b15d7dc272140229de54b",
+    "sha256": "72b497cbb88d3ff0a76fd7b922de3c11343c6be27d206adec921d5ee5f0d68b8",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 180,
+      "dx": 9.398000000000001,
+      "dy": 10.413999999999998
+    }
+  },
+  {
+    "board": "SparkFun-SSOP-to-DIP-Adapter-28-Pin",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ssop-to-dip-adapter-28-pin.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SSOP-DIP_Adapter_28-Pin/blob/aa7da5aee40eaa443f9eec398302200262ddd6c2/Hardware/SparkFun_SSOP28-DIP-Adapter-v12.brd",
+    "commit": "aa7da5aee40eaa443f9eec398302200262ddd6c2",
+    "sha256": "2a36a156e481296a35485f89d5dac235bd64f7691980e76ae3b5a9f2e4589dc0",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -17.78,
+      "dy": -8.89
+    }
+  },
+  {
+    "board": "SparkFun-SSOP-to-DIP-Adapter-8-Pin",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-ssop-to-dip-adapter-8-pin.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SSOP-DIP_Adapter_8-Pin/blob/822fa04f6ebe44bd928ebb99cc8289563b7671d1/Hardware/SparkFun_adapter-ssop8-v10.brd",
+    "commit": "822fa04f6ebe44bd928ebb99cc8289563b7671d1",
+    "sha256": "c24b00f0038e4d48dd604e795f5191df5c0706e6b9a9602cb0d5d0f31c0c1aa4",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Serial-Flash-Breakout-Assembled-128Mbit",
+    "product_urls": [
+      "https://www.sparkfun.com/serial-flash-breakout-assembled-128mbit.html"
+    ],
+    "status": "native-comparison-incomplete",
+    "note": "Native download returned HTTP 403 and no readable primary CAD was available."
+  },
+  {
+    "board": "SparkFun-Shift-Register-Breakout-74HC595",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-shift-register-breakout-74hc595.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Shift_Register_Breakout-74HC595/blob/f1c0c5197bf8717bc63b2a063fa80af93ebb85a7/Hardware/SparkFun_Shift_Register_Breakout-74HC595.brd",
+    "commit": "f1c0c5197bf8717bc63b2a063fa80af93ebb85a7",
+    "sha256": "92010d8df145ab7237f9f2e32de2480219d7a0e85e9086f724393708b32aeebe",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -11.43,
+      "dy": -15.24
+    }
+  },
+  {
+    "board": "SparkFun-Solderable-Breadboard-Mini",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-solder-able-breadboard-mini.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Solderable_Breadboard_Mini/blob/21c9c0a8cc5894bf99ae2274c6585e3ec3654982/hardware/solderable_breadboard_mini.brd",
+    "commit": "21c9c0a8cc5894bf99ae2274c6585e3ec3654982",
+    "sha256": "a283f598483395372ab45acab146ebea4d09a20e8b2e9ccdf70d789748d46e6e",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -22.86,
+      "dy": -16.51
+    }
+  },
+  {
+    "board": "SparkFun-TRRS-3.5mm-Jack-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-trrs-3-5mm-jack-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/TRRS_3.5mm_Jack_Breakout/blob/1e6fa3677d11380108fc276f8680482839ed4603/Hardware/SparkFun_TRRS_3.5mm_Jack_Breakout.brd",
+    "commit": "1e6fa3677d11380108fc276f8680482839ed4603",
+    "sha256": "781c5e099bc9ae86c18defa8f4253c6b429597c6d5196df30e26eec4b24ce2a4",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -8.89
+    }
+  },
+  {
+    "board": "SparkFun-Thermocouple-Breakout-MAX31855K",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-thermocouple-breakout-max31855k.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/MAX31855K_Thermocouple_Breakout/blob/f8cb936036c24fd260d5842e5c0a71281a92879e/Hardware/SparkFun_Thermocouple_Breakout.brd",
+    "commit": "f8cb936036c24fd260d5842e5c0a71281a92879e",
+    "sha256": "7b4a6910ee9a3396b52fb790c173ab683e783b59718a9c1f38cfbc9be6438793",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 180,
+      "dx": 14.986000000000002,
+      "dy": 9.905999999999999
+    }
+  },
+  {
+    "board": "SparkFun-ToF-Range-Finder-Breakout-VL6180",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-tof-range-finder-breakout-vl6180.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/ToF_Range_Finder_Breakout-VL6180/blob/2faa308fd111d75ad37b4861f93b4bca551254aa/Hardware/SparkFun_VL6180_Breakout.brd",
+    "commit": "2faa308fd111d75ad37b4861f93b4bca551254aa",
+    "sha256": "cb42395e065042391444b8f1c4a75090208085f8474b0353ceeb04da37e1117c",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-Transceiver-Breakout-MAX3232",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-transceiver-breakout-max3232.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/MAX3232_Breakout/blob/a622b6bf9c8cedb17b93a7e8bec73c2f4ea1efc2/Hardware/SparkFun_MAX3232_Breakout.brd",
+    "commit": "a622b6bf9c8cedb17b93a7e8bec73c2f4ea1efc2",
+    "sha256": "613a2d13cdead00c8db685ba180e1d84f49bb3363339259f6d7e727d24d76cc1",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -6.985
+    }
+  },
+  {
+    "board": "SparkFun-Transceiver-Breakout-RS-485",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-transceiver-breakout-rs-485.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/RS-485_Breakout/blob/54936845f86b7db99fc20ec694bf85447449e1e9/Hardware/RS485_Breakout.brd",
+    "commit": "54936845f86b7db99fc20ec694bf85447449e1e9",
+    "sha256": "354fe16fafc684f816704c012e1fc364b7657e93284c295a4eef6f80436a2e29",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -11.43,
+      "dy": -13.97
+    }
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-ADXL335",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-adxl335.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/ADXL335_Breakout/blob/a6bd15dc1c323079e7c0a6c2453a8c9bb4c61abb/Hardware/ADXL335_Breakout.brd",
+    "commit": "a6bd15dc1c323079e7c0a6c2453a8c9bb4c61abb",
+    "sha256": "8e0987ccbae9df81317d1b221de2d5590153391457542fdc88e6347270fb739e",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -8.89,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-ADXL345",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-adxl345.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/ADXL345_Breakout/blob/8e83a624bcaea0a3071885c58634b56fbefa346d/Hardware/ADXL345_Breakout.brd",
+    "commit": "8e83a624bcaea0a3071885c58634b56fbefa346d",
+    "sha256": "c24922728d0d5e47a2ae2fc88ac5c1f9433176839e0dfac97392f58ebb3ae5ba",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -7.62
+    }
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-ADXL362",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-adxl362.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/ADXL362_Breakout/blob/9279f925a8eb91bb7dd96653d6e110594eaf1cb7/Hardware/ADXL362%20BOB%20v01.brd",
+    "commit": "9279f925a8eb91bb7dd96653d6e110594eaf1cb7",
+    "sha256": "9d4f932d61597e9528ec6bc8f7b4e05111d02a49fb9d6b711c040dcc887bf01d",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -5.08
+    }
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-LIS3DH",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-lis3dh.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/LIS3DH_Breakout/blob/a57ba3b3d98e85724a43635a34a181869db26e82/Hardware/SparkFun_LIS3DH-Breakout.brd",
+    "commit": "a57ba3b3d98e85724a43635a34a181869db26e82",
+    "sha256": "dbb8693c545a98e21b53b401b2a105d8f26fa58efb095179618de399185d22a5",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -11.43,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-LIS3DH-(with Headers)",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-lis3dh.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/LIS3DH_Breakout/blob/a57ba3b3d98e85724a43635a34a181869db26e82/Hardware/SparkFun_LIS3DH-Breakout.brd",
+    "commit": "a57ba3b3d98e85724a43635a34a181869db26e82",
+    "sha256": "dbb8693c545a98e21b53b401b2a105d8f26fa58efb095179618de399185d22a5",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -11.43,
+      "dy": -6.35
+    }
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-MMA8452Q",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-mma8452q.html"
+    ],
+    "status": "native-comparison-incomplete",
+    "note": "README links to revision V_H1.1_L1.1.0. Native files were downloaded but use binary EAGLE, which this comparison could not read.",
+    "hardware_repository_url": "https://github.com/sparkfun/MMA8452_Accelerometer/tree/V_H1.1_L1.1.0"
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-MMA8452Q-Qwiic",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-mma8452q-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/Qwiic_Accelerometer_MMA8452Q/blob/06ba5d10b21cc80587420c7c02cbcea12b0caaa2/Hardware/Qwiic_Accelerometer-MMA8452Q.brd",
+    "commit": "06ba5d10b21cc80587420c7c02cbcea12b0caaa2",
+    "sha256": "b3e40a722ec27137ee080475e4fb17deb29d6d464540399707ac2cafabbe9c96",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-Triple-Axis-Accelerometer-Breakout-MMA8452Q-With-Headers",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-mma8452q.html"
+    ],
+    "status": "native-comparison-incomplete",
+    "note": "README links to revision V_H1.1_L1.1.0. Native files were downloaded but use binary EAGLE, which this comparison could not read.",
+    "hardware_repository_url": "https://github.com/sparkfun/MMA8452_Accelerometer/tree/V_H1.1_L1.1.0"
+  },
+  {
+    "board": "SparkFun-Tristimulus-Color-Sensor-OPT4048DTSR-Qwiic",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-tristimulus-color-sensor-opt4048dtsr-qwiic.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_Tristimulus_Color_Sensor-OPT4048/blob/e9f300b54d0f1a3485fb81930411f79493a0acc3/Hardware/Qwiic/SparkFun_Color_Sensor_OPT4048.brd",
+    "commit": "e9f300b54d0f1a3485fb81930411f79493a0acc3",
+    "sha256": "e045b2b7d5df112e0112fbb35c9d275635f9e0e354ea9fd43f0576fbdf7c0cc0",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-USB-C-Breakout-Horizontal",
+    "product_urls": ["https://www.sparkfun.com/sparkfun-usb-c-breakout.html"],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/USB-C-Breakout/blob/c37b0849e0db8a6f9a3df06f9301f303fe85cd8f/Hardware/USB-C-Breakout.brd",
+    "commit": "c37b0849e0db8a6f9a3df06f9301f303fe85cd8f",
+    "sha256": "e38f0e7fdc49fb2b1801547a5e0f2db2950a6d5d7f6e57879605e6446d9cd418",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -10.795
+    }
+  },
+  {
+    "board": "SparkFun-USB-C-Breakout-Horizontal-with-headers",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-usb-c-breakout-horizontal-with-headers.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/USB-C-Breakout/blob/c37b0849e0db8a6f9a3df06f9301f303fe85cd8f/Hardware/USB-C-Breakout.brd",
+    "commit": "c37b0849e0db8a6f9a3df06f9301f303fe85cd8f",
+    "sha256": "e38f0e7fdc49fb2b1801547a5e0f2db2950a6d5d7f6e57879605e6446d9cd418",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -10.795
+    }
+  },
+  {
+    "board": "SparkFun-USB-C-Breakout-Vertical",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-usb-c-breakout-vertical.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/SparkFun_USB-C_Vertical_Breakout/blob/4c7334fc922f8f0e9de07536f063adfe0231c05f/Hardware/USB%20C%20Vertical%20Breakout-PTH.brd",
+    "commit": "4c7334fc922f8f0e9de07536f063adfe0231c05f",
+    "sha256": "2784335f3c81b08a377dbf816ee3ebcd176c5af507873616b0ec695450e0484f",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -5.715,
+      "dy": -10.16
+    }
+  },
+  {
+    "board": "SparkFun-USB-Type-A-Female-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-usb-type-a-female-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/USB_Type_A_Female_Breakout/blob/afd8433bcd2237e66a1b518ff0a6292d453c9e44/Hardware/USB_Type_A_Female_Breakout.brd",
+    "commit": "afd8433bcd2237e66a1b518ff0a6292d453c9e44",
+    "sha256": "4c1abac40ebcb42f3bc9d095fe772a528e49786d45e84ae9a21f0cfb7e32c4ac",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -12.7
+    }
+  },
+  {
+    "board": "SparkFun-USB-to-Serial-Breakout-FT232RL",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-usb-to-serial-breakout-ft232rl.html"
+    ],
+    "status": "variant-mismatch-changes-excluded",
+    "reference_url": "https://github.com/sparkfun/FT232RL_USB_Breakout/blob/54b99c92ad6b70c9a0b2f86ae6260e1fe7cc527a/Hardware/FT232R-Breakout.brd",
+    "commit": "54b99c92ad6b70c9a0b2f86ae6260e1fe7cc527a",
+    "sha256": "b67e8389f41e4ef0f0941c8e5824fc90fda46b3cc9dd629b63f0f08b59adbb30",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 90,
+      "dx": 11.429999999999998,
+      "dy": -16.51
+    },
+    "note": "Linked V3.7 reference uses Micro-USB; existing conversion uses USB-C. All PR changes to this board were removed."
+  },
+  {
+    "board": "SparkFun-Voltage-Level-Translator-Breakout-TXB0104",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-voltage-level-translator-breakout-txb0104.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/TXB0104_breakout/blob/c8bf609f801a894d4af649a7134cd0ecddab8fa3/Hardware/TXB0104_breakout.brd",
+    "commit": "c8bf609f801a894d4af649a7134cd0ecddab8fa3",
+    "sha256": "cbc95b9d58535050ba95fbf71247c9ef8e59da89155d0a8bb25222447943315c",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -6.35,
+      "dy": -8.89
+    }
+  },
+  {
+    "board": "SparkFun-WiFi-IR-Blaster-ESP8266",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-wifi-ir-blaster-esp8266.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/ESP8266_WiFi_IR_Blaster/blob/c83f311c1ac7a4ad0063cb75b9e53b5a586efaec/Hardware/esp8266_ir_blaster.brd",
+    "commit": "c83f311c1ac7a4ad0063cb75b9e53b5a586efaec",
+    "sha256": "d0445ebd7c71f8c0a16e6bc91e5549cdddd7e77b30cd2ec9cc250d42cc2653ef",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -12.7,
+      "dy": -16.51
+    }
+  },
+  {
+    "board": "SparkFun-microB-USB-Breakout",
+    "product_urls": [
+      "https://www.sparkfun.com/sparkfun-microb-usb-breakout.html"
+    ],
+    "status": "native-reference-available",
+    "reference_url": "https://github.com/sparkfun/USB_microB_Breakout_Board/blob/9d1460eb6ad7acf2a49fa730fcb1bb1ad26e4256/Hardware/Breakout%20Board%20for%20USB%20microB.brd",
+    "commit": "9d1460eb6ad7acf2a49fa730fcb1bb1ad26e4256",
+    "sha256": "7fe98790a152a9ffa0c5dcb0e602075aac8a991b8e7fa309f487559e45e5db67",
+    "format": "EAGLE XML",
+    "coordinate_transform": {
+      "angle": 0,
+      "dx": -10.16,
+      "dy": -5.715
+    }
+  }
+]

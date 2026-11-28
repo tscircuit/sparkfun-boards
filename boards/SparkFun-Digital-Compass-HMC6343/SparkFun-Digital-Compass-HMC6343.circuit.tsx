@@ -1,23 +1,20 @@
+import { factoryFootprints } from "./factory-footprints"
 import { HMC6343 } from "./HMC6343"
 import { sel } from "@tscircuit/core"
 
 export default () => (
-  <board width="20.32mm" height="20.32mm">
+  <board
+    minTraceToPadEdgeClearance="0.2032mm"
+    minViaEdgeToPadEdgeClearance="0.2032mm"
+    minBoardEdgeClearance="0.2032mm"
+    width="20.32mm"
+    height="20.32mm"
+  >
     <HMC6343
       name="U1"
       schWidth="1.4mm"
       schX={15}
       schY={12.7}
-      connections={{
-        SDA: sel.net.SDA,
-        SCL: sel.net.SCL,
-        CS: sel.U1.pin34,
-        pin3: sel.net.V3_3,
-        pin11: sel.net.V3_3,
-        pin21: sel.net.V3_3,
-        pin25: sel.net.GND,
-        pin29: sel.net.GND,
-      }}
       schPinArrangement={{
         leftSide: {
           direction: "top-to-bottom",
@@ -36,6 +33,7 @@ export default () => (
           marginBottom: 0.4,
         },
       }}
+      {...factoryFootprints.U1}
     />
 
     <netlabel
@@ -56,11 +54,10 @@ export default () => (
 
     <capacitor
       name="C1"
-      capacitance="0.1uF"
-      footprint="0603"
       schX={10}
       schY={12.4}
       schRotation={-90}
+      {...factoryFootprints.C1}
     />
     <netlabel
       net="V3_3"
@@ -80,11 +77,10 @@ export default () => (
 
     <capacitor
       name="C2"
-      capacitance="1.0uF"
-      footprint="0603"
       schX={12}
       schY={12.4}
       schRotation={-90}
+      {...factoryFootprints.C2}
     />
     <netlabel
       net="V3_3"
@@ -104,48 +100,6 @@ export default () => (
 
     <solderjumper
       name="JP1"
-      footprint={
-        <footprint name="Jumper_3_NC_H_Pad">
-          <smtpad
-            portHints={["1"]}
-            pcbX="-1.016mm"
-            pcbY="0mm"
-            width="0.635mm"
-            height="1.27mm"
-            shape="rect"
-          />
-          <smtpad
-            portHints={["2"]}
-            pcbX="0mm"
-            pcbY="0mm"
-            width="0.635mm"
-            height="1.27mm"
-            shape="rect"
-          />
-          <smtpad
-            portHints={["3"]}
-            pcbX="1.016mm"
-            pcbY="0mm"
-            width="0.635mm"
-            height="1.27mm"
-            shape="rect"
-          />
-          <smtpad
-            pcbX="-0.508mm"
-            pcbY="0mm"
-            width="0.381mm"
-            height="0.4mm"
-            shape="rect"
-          />
-          <smtpad
-            pcbX="0.508mm"
-            pcbY="0mm"
-            width="0.381mm"
-            height="0.4mm"
-            shape="rect"
-          />
-        </footprint>
-      }
       bridgedPins={[
         ["1", "2"],
         ["2", "3"],
@@ -154,32 +108,24 @@ export default () => (
       schX={20.5}
       schY={13.5}
       pinCount={3}
+      doNotPlace
+      {...factoryFootprints.JP1}
     />
 
     <resistor
       name="R2"
-      resistance="10K"
-      footprint="0603"
       schX={21.5}
       schY={12.2}
       schRotation={-90}
-      connections={{
-        pin1: ".JP1 > .pin1",
-        pin2: "net.SDA",
-      }}
+      {...factoryFootprints.R2}
     />
 
     <resistor
       name="R1"
-      resistance="10K"
-      footprint="0603"
       schX={19.5}
       schY={12.2}
       schRotation={-90}
-      connections={{
-        pin1: ".JP1 > .pin3",
-        pin2: "net.SCL",
-      }}
+      {...factoryFootprints.R1}
     />
 
     <netlabel
@@ -194,18 +140,18 @@ export default () => (
       schX={19.5}
       schY={11.5}
       anchorSide="top"
-      connectsTo={sel.R1.pin2}
+      connectsTo={sel.R1.pin1}
     />
     <netlabel
       net="SDA"
       schX={21.5}
       schY={11.5}
       anchorSide="top"
-      connectsTo={sel.R2.pin2}
+      connectsTo={sel.R2.pin1}
     />
     <jumper
       name="J3"
-      footprint={"pinrow4_id1.016_od1.88_nosquareplating_doublesidedpinlabel"}
+      allowOffBoard
       schWidth={0.65}
       cadModel={null}
       schDirection="left"
@@ -223,12 +169,7 @@ export default () => (
       }}
       schX={5}
       schY={12.7}
-      pcbX={1.5}
-      pcbY={-8.43}
-      connections={{
-        GND: "net.GND",
-        V3_3: "net.V3_3",
-      }}
+      {...factoryFootprints.J3}
     />
 
     <netlabel

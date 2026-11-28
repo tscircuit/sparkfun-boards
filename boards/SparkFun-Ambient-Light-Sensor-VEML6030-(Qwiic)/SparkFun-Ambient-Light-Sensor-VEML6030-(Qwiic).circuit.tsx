@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "tscircuit"
 import { VEML6030 } from "./VEML6030"
 import { SM04B_SRSS_TB_LF__SN } from "./SM04B_SRSS_TB_LF__SN"
@@ -11,6 +12,11 @@ const jumperPinLabels = {
 }
 export default () => (
   <board width="25.4mm" height="25.4mm">
+    <autoroutingphase
+      minTraceToPadEdgeClearance="0.15mm"
+      minViaEdgeToPadEdgeClearance="0.15mm"
+      minBoardEdgeClearance="0.3mm"
+    />
     <VEML6030 name="U1" schY={1.5} pcbRotation={-90} />
     <SM04B_SRSS_TB_LF__SN
       name="J1"
@@ -34,6 +40,7 @@ export default () => (
       capacitance="0.1uF"
       footprint="cap0402"
       connections={{ pin1: sel.U1.pin6, pin2: sel.net().GND }}
+      maxDecouplingTraceLength={8}
     />
     <resistor
       name="R5"
@@ -77,23 +84,20 @@ export default () => (
     <resistor
       name="R4"
       resistance="1k"
-      footprint="0603"
-      pcbX={-10.109}
-      pcbY={4.318}
       schY={-7.1}
       schX={-1.8}
       schRotation={90}
-      connections={{ pin1: sel.D1.pin1, pin2: sel.JP1.pin1 }}
+      connections={{ pin1: sel.D1.pin2, pin2: sel.JP1.pin1 }}
+      {...factoryFootprints.R4}
     />
     <led
+      pinLabels={{ pin1: "cathode", pin2: "anode" }}
       name="D1"
       color="red"
-      footprint="0603"
-      pcbX={-10.236}
-      pcbY={5.613}
       schRotation={-90}
       schY={-8.3}
       schX={-1.8}
+      {...factoryFootprints.D1}
     />
     <solderjumper
       name="JP1"
@@ -107,6 +111,7 @@ export default () => (
       pcbX={-10.16}
       pcbY={3.81}
       layer="bottom"
+      doNotPlace
     />
     <solderjumper
       name="JP2"
@@ -120,6 +125,7 @@ export default () => (
       pcbX={-5.588}
       pcbY={-4.699}
       layer="bottom"
+      doNotPlace
     />
     <solderjumper
       name="JP3"
@@ -132,9 +138,12 @@ export default () => (
       pcbY={-5.4}
       layer="bottom"
       connections={{ pin2: sel.net().V3_3 }}
+      doNotPlace
     />
     <jumper
+      doNotPlace
       name="J3"
+      allowOffBoard
       schWidth={0.7}
       schX={8}
       schY={-1}
@@ -395,7 +404,7 @@ export default () => (
     />
     <netlabel
       net="GND"
-      connection="D1.pin2"
+      connection="D1.pin1"
       anchorSide="top"
       schX={-1.8}
       schY={-10}

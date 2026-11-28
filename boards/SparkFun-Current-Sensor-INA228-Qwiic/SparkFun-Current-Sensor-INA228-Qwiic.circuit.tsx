@@ -1,11 +1,19 @@
+import { factoryFootprints } from "./factory-footprints"
 import { SM04B_SRSS_TB_LF__SN_ } from "./imports/SM04B_SRSS_TB_LF__SN_"
 import { sel } from "tscircuit"
 import { INA228AIDGST } from "./imports/INA228AIDGST"
 import { A_1751251 } from "./imports/A_1751251"
 
+// SparkFun’s pinned INA2XX .kicad_pro sets min_copper_edge_clearance to 0.0762 mm.
+// https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_INA2XX/blob/313d3e2c03218f00eb5fb051d5594f05c95abecf/Hardware/SparkFun_Qwiic_Current_Sensor_INA2XX.kicad_pro
 export default () => {
   return (
-    <board width={25.4} height={25.4}>
+    <board width={25.4} height={25.4} minBoardEdgeClearance="0.0762mm">
+      <autoroutingphase
+        minViaEdgeToPadEdgeClearance="0.3mm"
+        minTraceToPadEdgeClearance="0.2mm"
+        autorouter={{ local: true }}
+      />
       <schematicsection name="power_inputs" displayName="Power Inputs" />
       <schematicsection name="sensor" displayName="INA228 Current Sensor" />
       <schematicsection name="power_led" displayName="Power LED" />
@@ -89,6 +97,7 @@ export default () => {
         pcbX="8mm"
         pcbY="-2.5mm"
         connections={{ pin1: sel.net().LED_JP, pin2: sel.net.VCC }}
+        doNotPlace
       />
       <solderjumper
         name="JP2"
@@ -99,6 +108,7 @@ export default () => {
         schRotation={180}
         pinCount={3}
         footprint="solderjumper3_bridged123_pw0.66_pl1.27_p1"
+        bridgedPins={[["1", "2", "3"]]}
         pcbX="3.5mm"
         pcbY="2mm"
         connections={{
@@ -106,6 +116,7 @@ export default () => {
           pin2: sel.net.VCC,
           pin3: sel.net().I2C_SCL_PU,
         }}
+        doNotPlace
       />
       <solderjumper
         name="JP7"
@@ -119,6 +130,7 @@ export default () => {
         pcbX="7mm"
         pcbY="7.5mm"
         connections={{ pin1: sel.net().VBUS, pin2: sel.net().IN_POS }}
+        doNotPlace
       />
 
       <INA228AIDGST
@@ -146,33 +158,31 @@ export default () => {
 
       <SM04B_SRSS_TB_LF__SN_
         name="J1"
-        layer="top"
+        allowOffBoard
         schSectionName="connectors"
         schX={-7}
         schY={-6}
-        pcbX="-10mm"
-        pcbRotation={-90}
         connections={{
           GND: sel.net.GND,
           VDD: sel.net.VCC,
           SDA: sel.net().SDA,
           SCL: sel.net().SCL,
         }}
+        {...factoryFootprints.J1}
       />
       <SM04B_SRSS_TB_LF__SN_
         name="J2"
-        layer="top"
+        allowOffBoard
         schSectionName="connectors"
         schX={-3}
         schY={-6}
-        pcbX="10mm"
-        pcbRotation={90}
         connections={{
           GND: sel.net.GND,
           VDD: sel.net.VCC,
           SDA: sel.net().SDA,
           SCL: sel.net().SCL,
         }}
+        {...factoryFootprints.J2}
       />
 
       <capacitor
@@ -273,6 +283,7 @@ export default () => {
         pcbX="-5mm"
         pcbY="-8mm"
         connections={{ pin1: sel.net.GND, pin2: sel.net().A1 }}
+        doNotPlace
       />
       <solderjumper
         name="JP5"
@@ -286,6 +297,7 @@ export default () => {
         pcbX="-1.5mm"
         pcbY="-8mm"
         connections={{ pin1: sel.net.GND, pin2: sel.net().A0 }}
+        doNotPlace
       />
 
       <resistor
@@ -305,7 +317,7 @@ export default () => {
         name="R8"
         layer="top"
         schSectionName="power_inputs"
-        schX={-6}
+        schX={-6.28}
         schY={5}
         schRotation={90}
         resistance="10k"
@@ -319,7 +331,7 @@ export default () => {
         name="JP3"
         layer="bottom"
         schSectionName="power_inputs"
-        schX={-4.74}
+        schX={-4.46}
         schY={5}
         schRotation={0}
         pinCount={2}
@@ -327,6 +339,7 @@ export default () => {
         pcbX="-7mm"
         pcbY="5mm"
         connections={{ pin1: sel.net().SHUNT, pin2: sel.net().IN_POS }}
+        doNotPlace
       />
 
       <resistor
@@ -358,6 +371,7 @@ export default () => {
         connections={{ pin1: sel.net.GND, pin2: sel.net().LED_D1 }}
       />
       <jumper
+        doNotPlace
         name="J3"
         layer="top"
         schSectionName="connectors"

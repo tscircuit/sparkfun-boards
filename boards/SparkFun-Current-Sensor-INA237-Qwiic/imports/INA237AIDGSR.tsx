@@ -1,3 +1,4 @@
+import { factoryFootprints } from "../factory-footprints"
 import type { ChipProps } from "@tscircuit/props"
 
 const pinLabels = {
@@ -15,6 +16,7 @@ const pinLabels = {
 
 const pinAttributes = {
   pin7: { requiresGround: true },
+  pin6: { requiresPower: true },
 } as const
 
 export const INA237AIDGSR = (props: ChipProps<typeof pinLabels>) => {
@@ -26,7 +28,7 @@ export const INA237AIDGSR = (props: ChipProps<typeof pinLabels>) => {
         jlcpcb: ["C2864837"],
       }}
       manufacturerPartNumber="INA237AIDGSR"
-      footprint="dfn10_p0.5mm_w6mm_pw0.3mm_pl1.3mm_pin1location(leftside,bottom)"
+      footprint={factoryFootprints.U2.footprint}
       cadModel={{
         objUrl:
           "https://modelcdn.tscircuit.com/easyeda_models/assets/C2864837.obj?uuid=854098f5cce54b6caab82164a7d3deef",

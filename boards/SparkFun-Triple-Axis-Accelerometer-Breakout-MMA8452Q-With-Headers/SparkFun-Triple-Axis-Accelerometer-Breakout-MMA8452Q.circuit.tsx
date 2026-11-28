@@ -98,9 +98,11 @@ export default () => {
         layer={"bottom"}
         pcbX={0.45}
         pcbY={0}
+        doNotPlace
       />
       <pinheader
         name="JP3"
+        allowOffBoard
         schWidth={0.7}
         pinLabels={JPPinlabel}
         pinCount={6}

@@ -166,6 +166,7 @@ export default () => (
     />
     <jumper
       name="JP1"
+      allowOffBoard
       connections={{
         pin1: sel.net().GND,
         pin2: sel.net().VCC,
@@ -194,6 +195,7 @@ export default () => (
         pin2: sel.net().VCC,
         pin3: sel.R2.pin2,
       }}
+      doNotPlace
     />
     <solderjumper
       name="JP3"
@@ -204,6 +206,7 @@ export default () => (
       pinCount={2}
       layer="bottom"
       schRotation={-90}
+      doNotPlace
     />
     <netlabel
       net="VCC"
