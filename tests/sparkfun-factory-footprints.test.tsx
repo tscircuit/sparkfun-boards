@@ -74,7 +74,9 @@ test("restored factory footprints retain the published pad positions and layers"
       expect(dimensions.width).toBeCloseTo(expected.width, 5)
       expect(dimensions.height).toBeCloseTo(expected.height, 5)
       if ("drill" in expected && actual?.type === "pcb_plated_hole")
-        expect(actual.hole_diameter).toBeCloseTo(Number(expected.drill), 5)
+        expect(
+          "hole_diameter" in actual ? actual.hole_diameter : undefined,
+        ).toBeCloseTo(Number(expected.drill), 5)
       const point = actual && center(actual)
       expect(point?.x, label).toBeCloseTo(expected.x, 5)
       expect(point?.y, label).toBeCloseTo(expected.y, 5)
