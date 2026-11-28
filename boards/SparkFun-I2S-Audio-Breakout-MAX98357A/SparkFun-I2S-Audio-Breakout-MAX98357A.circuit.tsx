@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import manualEdits from "./manual-edits.json"
 import { MAX98357AETE_T } from "./MAX98357AETE_T"
 import { sel } from "tscircuit"
@@ -62,23 +63,17 @@ export default () => (
       name="C1"
       maxDecouplingTraceLength={10}
       capacitance="10uF"
-      footprint="0805"
-      pcbRotation={-90}
-      pcbX={1.241}
-      pcbY={-5.105}
       schRotation={-90}
       connections={{ pin1: sel.U1.pin7 }}
+      {...factoryFootprints.C1}
     />
     <capacitor
       name="C2"
       maxDecouplingTraceLength={6}
       capacitance="0.1uF"
-      footprint="0603"
-      pcbRotation={-90}
-      pcbX={-0.533}
-      pcbY={-5.105}
       schRotation={-90}
       connections={{ pin1: sel.C1.pin1 }}
+      {...factoryFootprints.C2}
     />
 
     <solderjumper
@@ -91,6 +86,7 @@ export default () => (
       pcbX={-1.198}
       layer="bottom"
       pcbRotation={180}
+      doNotPlace
     />
     <solderjumper
       name="JP2"
@@ -103,6 +99,7 @@ export default () => (
       pcbY={-7.557}
       pcbX={0.123}
       layer="bottom"
+      doNotPlace
     />
     <jumper
       cadModel={null}

@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "tscircuit"
 import { VEML6030 } from "./VEML6030"
 import { SM04B_SRSS_TB_LF__SN } from "./SM04B_SRSS_TB_LF__SN"
@@ -83,25 +84,20 @@ export default () => (
     <resistor
       name="R4"
       resistance="1k"
-      footprint="0603"
-      pcbX={-9.109}
-      pcbY={4.118}
       schY={-7.1}
       schX={-1.8}
       schRotation={90}
       connections={{ pin1: sel.D1.pin2, pin2: sel.JP1.pin1 }}
+      {...factoryFootprints.R4}
     />
     <led
       pinLabels={{ pin1: "cathode", pin2: "anode" }}
-      pcbRotation={180}
       name="D1"
       color="red"
-      footprint="0603"
-      pcbX={-10.236}
-      pcbY={5.613}
       schRotation={-90}
       schY={-8.3}
       schX={-1.8}
+      {...factoryFootprints.D1}
     />
     <solderjumper
       name="JP1"
@@ -115,6 +111,7 @@ export default () => (
       pcbX={-10.16}
       pcbY={3.81}
       layer="bottom"
+      doNotPlace
     />
     <solderjumper
       name="JP2"
@@ -128,6 +125,7 @@ export default () => (
       pcbX={-5.588}
       pcbY={-4.699}
       layer="bottom"
+      doNotPlace
     />
     <solderjumper
       name="JP3"
@@ -140,6 +138,7 @@ export default () => (
       pcbY={-5.4}
       layer="bottom"
       connections={{ pin2: sel.net().V3_3 }}
+      doNotPlace
     />
     <jumper
       doNotPlace

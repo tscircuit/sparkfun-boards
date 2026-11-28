@@ -190,6 +190,7 @@ export default () => (
       pcbX={4.5}
       pcbY={-0.8}
       footprint="solderjumper2_pw0.635_ph1.27_p0.9"
+      doNotPlace
     />
     <solderjumper
       name="JP4"
@@ -207,6 +208,7 @@ export default () => (
       pcbY={-1.651}
       bridgedPins={[["1", "2", "3"]]}
       footprint="solderjumper3_bridged123_pw0.635_ph1.27_p0.9"
+      doNotPlace
     />
 
     <hole diameter={3.302} pcbX={-8.89} />

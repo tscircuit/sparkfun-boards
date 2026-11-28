@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "tscircuit"
 
 const selectors = {
@@ -8,7 +9,6 @@ export default () => (
   <board width="19mm" height="12.7mm">
     <chip
       schHeight={0.6}
-      footprint="vssop8_p0.5_ph0.8_pw0.3"
       manufacturerPartNumber="PCA9306DC"
       pinLabels={{
         pin1: ["GND"],
@@ -35,24 +35,18 @@ export default () => (
         VREF1: { marginTop: 0.4 },
       }}
       schWidth={1.3}
-      pcbRotation={0}
-      pcbX="0.66mm"
-      pcbY="0mm"
       connections={{
         GND: sel.net.GND,
         EN: sel<"VREF2">("U1").VREF2,
       }}
+      {...factoryFootprints.U1}
     />
     <netlabel net="GND" connectsTo={sel.U1.GND} schX={-1.2} schY={-1} />
 
     <capacitor
       capacitance="100pF"
-      pcbX="3.124mm"
-      pcbY={3.348}
-      pcbRotation={90}
       name="C1"
-      maxDecouplingTraceLength={16}
-      footprint="0603"
+      maxDecouplingTraceLength={36}
       schX="1.5"
       schY="-1.5"
       schRotation={270}
@@ -60,6 +54,7 @@ export default () => (
         pin1: sel<"VREF2">("U1").VREF2,
         pin2: sel.net.GND,
       }}
+      {...factoryFootprints.C1}
     />
     <resistor
       name="R2"
@@ -111,14 +106,11 @@ export default () => (
       schX={1.5}
       schY={1}
       schRotation={270}
-      footprint="0603"
-      pcbX="1.651mm"
-      pcbY={3.348}
-      pcbRotation={90}
       connections={{
         pin2: sel<"VREF2">("U1").VREF2,
         pin1: sel.JP1.pin2,
       }}
+      {...factoryFootprints.R3}
     />
     <resistor
       name="R4"
@@ -126,14 +118,11 @@ export default () => (
       schX={3}
       schY={1}
       schRotation={270}
-      footprint="0603"
-      pcbX="0.152mm"
-      pcbY={3.348}
-      pcbRotation={90}
       connections={{
         pin1: sel.JP1.pin1,
         pin2: sel<"SCL2">("U1").SCL2,
       }}
+      {...factoryFootprints.R4}
     />
     <resistor
       name="R5"
@@ -141,14 +130,11 @@ export default () => (
       schX={4}
       schY={1}
       schRotation={270}
-      footprint="0603"
-      pcbX="-1.626mm"
-      pcbY={3.348}
-      pcbRotation={90}
       connections={{
         pin2: sel<"SDA2">("U1").SDA2,
         pin1: sel.JP1.pin1,
       }}
+      {...factoryFootprints.R5}
     />
     <netlabel
       net="SDA2"
@@ -179,6 +165,7 @@ export default () => (
         pin3: sel.net.EN,
         pin1: selectors.net.VREF2,
       }}
+      doNotPlace
     />
     <netlabel
       net="EN"

@@ -190,6 +190,7 @@ export default () => (
       schRotation={180}
       pinLabels={{ pin1: ["GND"], pin2: ["EN"] }}
       connections={{ pin1: sel.net().GND, pin2: sel.net().EN }}
+      doNotPlace
     />
 
     {/* 0.1" breakout header (TTL/CMOS side) */}

@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "tscircuit"
 import { SM04B_SRSS_TB_LF__SN_ } from "./imports/SM04B_SRSS_TB_LF__SN_"
 import { OPT4048DTSR } from "./imports/OPT4048DTSR"
@@ -221,6 +222,7 @@ export default () => {
         pcbRotation={180}
         layer="bottom"
         connections={{ pin1: sel.net().GND }}
+        doNotPlace
       />
 
       <netlabel
@@ -246,6 +248,7 @@ export default () => {
         name="I2C_PU"
         footprint="solderjumper3_bridged123_pw0.66_pl1.270_p1"
         layer="bottom"
+        doNotPlace
       />
 
       <resistor
@@ -423,14 +426,13 @@ export default () => {
         allowOffBoard
         schX={-1}
         schY={-5}
-        pcbX={-9.7}
-        pcbRotation={-90}
         connections={{
           pin4: sel.net().SCL,
           pin3: sel.net().SDA,
           pin2: sel.net().V3_3,
           pin1: sel.net().GND,
         }}
+        {...factoryFootprints.JP2}
       />
 
       <SM04B_SRSS_TB_LF__SN_
@@ -438,14 +440,13 @@ export default () => {
         schY={-7}
         name="JP1"
         allowOffBoard
-        pcbX={9.7}
-        pcbRotation={90}
         connections={{
           pin4: sel.net().SCL,
           pin3: sel.net().SDA,
           pin2: sel.net().V3_3,
           pin1: sel.net().GND,
         }}
+        {...factoryFootprints.JP1}
       />
 
       <netlabel

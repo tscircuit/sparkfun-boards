@@ -223,6 +223,7 @@ export default () => (
         pin1: sel.R2.pin2,
         pin2: sel.net().V3_3,
       }}
+      doNotPlace
     />
     <hole diameter={3.302} pcbX={-10.16} pcbY={-10.16} />
     <hole diameter={3.302} pcbX={10.16} pcbY={-10.16} />

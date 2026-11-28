@@ -164,6 +164,7 @@ export default () => (
       pinCount={3}
       footprint="solderjumper3_p0.813_pw0.635_ph1.27"
       cadModel={null}
+      doNotPlace
     />
     <hole diameter={3.302} pcbX={-7.62} pcbY={7.62} />
     <hole diameter={3.302} pcbX={7.62} pcbY={7.62} />

@@ -141,6 +141,7 @@ export default () => {
         footprint="solderjumper3_bridged123_pw0.66_pl1.270_p1"
         pcbRotation={-90}
         layer="bottom"
+        doNotPlace
       />
       <solderjumper
         connections={{ pin1: sel.R5.pin1, pin2: sel.net().V3_3 }}
@@ -154,6 +155,7 @@ export default () => {
         footprint="solderjumper2_bridged12_pw0.66_pl1.270_p1"
         pcbRotation={180}
         layer="bottom"
+        doNotPlace
       />
       <solderjumper
         bridgedPins={[["1", "2"]]}
@@ -166,6 +168,7 @@ export default () => {
         footprint="solderjumper2_bridged12_pw0.66_pl1.270_p1"
         pcbRotation={180}
         layer="bottom"
+        doNotPlace
       />
 
       <schematictext

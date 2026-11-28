@@ -112,6 +112,7 @@ const HMC6343Breakout = () => (
       pinCount={3}
       pcbRotation="90deg"
       schRotation="180deg"
+      doNotPlace
     />
 
     <trace from=".SJ1 > .pin2" to="net.V3_3" />

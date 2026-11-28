@@ -28,6 +28,7 @@ export default () => (
         pin3: sel.net().VDDIO,
       }}
       schRotation="180deg"
+      doNotPlace
     />
     <silkscreentext
       text="PSU"
@@ -87,6 +88,7 @@ export default () => (
         pin2: sel.net.V3_3,
         pin1: sel.R3.pin2,
       }}
+      doNotPlace
     />
     <netlabel
       net="V3_3"
@@ -386,6 +388,7 @@ export default () => (
         pin2: sel.net().VDDIO,
         pin1: sel.R1.pin2,
       }}
+      doNotPlace
     />
     <silkscreentext text="INT" layer="bottom" pcbX={-10.3} pcbY={7.5} />
 
@@ -435,6 +438,7 @@ export default () => (
         pin2: sel.net().VDDIO,
         pin3: sel.R4.pin2,
       }}
+      doNotPlace
     />
     <netlabel
       net="VDDIO"

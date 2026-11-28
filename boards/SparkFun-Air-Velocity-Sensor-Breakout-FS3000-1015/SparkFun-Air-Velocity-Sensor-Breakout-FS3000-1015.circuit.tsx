@@ -25,7 +25,7 @@ export default () => {
         capacitance="0.1uF"
         footprint="cap0402"
         pcbRotation={-90}
-        pcbX={-5.332}
+        pcbX={-5.232}
         pcbY={8.89}
         connections={{ pin1: sel.JP3.pin1, pin2: sel.net().GND }}
       />
@@ -45,7 +45,7 @@ export default () => {
         schRotation={-90}
         schX={-3}
         schY={-0.5}
-        pcbX={-5.332}
+        pcbX={-5.232}
         pcbY={11.176}
         connections={{ pin2: sel.net().GND }}
       />
@@ -66,7 +66,7 @@ export default () => {
         capacitance="0.1uF"
         footprint="cap0402"
         pcbRotation={-90}
-        pcbX={5.332}
+        pcbX={5.232}
         pcbY={8.89}
       />
       <capacitor
@@ -78,7 +78,7 @@ export default () => {
         capacitance="1uF"
         footprint="cap0402"
         pcbRotation={90}
-        pcbX={5.332}
+        pcbX={5.232}
         pcbY={11.176}
       />
       <resistor
@@ -144,6 +144,7 @@ export default () => {
         footprint="solderjumper3_bridged123_pw0.66_pl1.270_p1"
         pcbRotation={-90}
         layer="bottom"
+        doNotPlace
       />
       <solderjumper
         connections={{ pin1: sel.R5.pin1, pin2: sel.net().V3_3 }}
@@ -157,6 +158,7 @@ export default () => {
         footprint="solderjumper2_bridged12_pw0.66_pl1.270_p1"
         pcbRotation={180}
         layer="bottom"
+        doNotPlace
       />
       <solderjumper
         bridgedPins={[["1", "2"]]}
@@ -169,6 +171,7 @@ export default () => {
         footprint="solderjumper2_bridged12_pw0.66_pl1.270_p1"
         pcbRotation={180}
         layer="bottom"
+        doNotPlace
       />
 
       <schematictext

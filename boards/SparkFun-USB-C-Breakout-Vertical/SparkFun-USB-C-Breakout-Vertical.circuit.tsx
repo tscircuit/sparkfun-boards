@@ -102,6 +102,7 @@ export default () => (
       footprint="solderjumper2_bridged12_pw0.66_pl1.270_p1"
       pcbRotation={180}
       layer="bottom"
+      doNotPlace
     />
     <netlabel net="SHLD" connectsTo={sel.JP1.pin2} />
 

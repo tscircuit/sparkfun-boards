@@ -237,6 +237,7 @@ export default () => (
         connections={{ pin2: sel.net.V3_3 }}
         pcbRotation={-90}
         schRotation={180}
+        doNotPlace
       />
       <silkscreentext
         text="I2C"
@@ -270,6 +271,7 @@ export default () => (
         bridgedPins={[["1", "2"]]}
         schRotation={90}
         connections={{ pin2: sel.net.V3_3 }}
+        doNotPlace
       />
     </group>
     <jumper

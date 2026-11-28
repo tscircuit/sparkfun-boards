@@ -72,7 +72,7 @@ export default () => (
       schX={-5.5}
       schY={2.9}
       pcbX={-1.245}
-      pcbY={2.432}
+      pcbY={2.232}
       schRotation={-90}
     />
     <capacitor
@@ -82,9 +82,8 @@ export default () => (
       schX={-7.2}
       schY={2.9}
       pcbX={1.295}
-      pcbY={2.432}
+      pcbY={2.232}
       schRotation={-90}
-      pcbRotation={180}
     />
     <netlabel
       net="V3_3"
@@ -167,6 +166,7 @@ export default () => (
       pcbY={1.915}
       pcbRotation={0}
       layer="bottom"
+      doNotPlace
     />
 
     <resistor
@@ -176,7 +176,7 @@ export default () => (
       schX={0.7}
       schY={3.6}
       pcbX={1.295}
-      pcbY={-2.413}
+      pcbY={-2.213}
       schRotation={90}
       connections={{ pin1: "net.INT" }}
     />
@@ -204,6 +204,7 @@ export default () => (
       pcbY={-1.895}
       pcbRotation={0}
       layer="bottom"
+      doNotPlace
     />
     <netlabel
       net="V3_3"
@@ -220,7 +221,7 @@ export default () => (
       schX={12.3}
       schY={3.7}
       pcbX={-1.245}
-      pcbY={-2.413}
+      pcbY={-2.213}
       schRotation={-90}
       connections={{ pin2: "D1.pin1" }}
     />

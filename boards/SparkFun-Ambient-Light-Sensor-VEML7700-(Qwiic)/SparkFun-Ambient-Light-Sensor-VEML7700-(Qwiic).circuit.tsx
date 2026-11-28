@@ -86,7 +86,7 @@ export default () => (
       name="R3"
       resistance="4.7k"
       footprint="0402"
-      pcbX={-9.6}
+      pcbX={-9.843}
       pcbY={-4.762}
       connections={{ pin1: sel.D1.pin2, pin2: sel.JP3.pin1 }}
       schRotation={90}
@@ -130,6 +130,7 @@ export default () => (
       pcbX={-9.843}
       pcbY={-6.2}
       layer="bottom"
+      doNotPlace
     />
     <solderjumper
       name="JP4"
@@ -142,6 +143,7 @@ export default () => (
       pcbY={-5.4}
       layer="bottom"
       connections={{ pin2: sel.net().V3_3 }}
+      doNotPlace
     />
     <jumper
       doNotPlace

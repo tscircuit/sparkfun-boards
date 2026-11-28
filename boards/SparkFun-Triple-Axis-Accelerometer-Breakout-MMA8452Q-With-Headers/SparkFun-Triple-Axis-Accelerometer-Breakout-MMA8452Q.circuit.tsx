@@ -98,6 +98,7 @@ export default () => {
         layer={"bottom"}
         pcbX={0.45}
         pcbY={0}
+        doNotPlace
       />
       <pinheader
         name="JP3"

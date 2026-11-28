@@ -291,6 +291,7 @@ export default () => (
       schX={24}
       schY={3}
       schSectionName="Indicator"
+      doNotPlace
     />
     <hole name="H1" diameter="3.2mm" pcbX={X(2.54)} pcbY={Y(22.86)} />
     <hole name="H2" diameter="3.2mm" pcbX={X(2.54)} pcbY={Y(2.54)} />

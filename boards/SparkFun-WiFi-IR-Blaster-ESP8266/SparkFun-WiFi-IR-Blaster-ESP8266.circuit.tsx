@@ -424,6 +424,7 @@ export default () => {
         pcbY={10.16}
         layer="bottom"
         connections={{ pin1: sel.net().IO16, pin2: sel.net().RESET }}
+        doNotPlace
       />
 
       {/* ======================= Headers ======================= */}

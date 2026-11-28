@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { sel } from "@tscircuit/core"
 import { BME280 } from "./BME280"
 
@@ -75,16 +76,13 @@ export default () => (
     <resistor
       name="R1"
       resistance="4.7k"
-      footprint="0603_textbottom"
       schRotation={90}
       schX={2.3}
       schY={1.6}
       connections={{
         pin1: sel.U1.pin6,
       }}
-      pcbX={-3.81}
-      pcbY={-3.175}
-      pcbRotation={180}
+      {...factoryFootprints.R1}
     />
     <solderjumper
       name="SJ1"
@@ -102,6 +100,7 @@ export default () => (
       pcbX={-3.045}
       pcbY={-4.62}
       pcbRotation={-90}
+      doNotPlace
     />
     <silkscreentext
       text="I2C"
@@ -127,7 +126,6 @@ export default () => (
     />
     <resistor
       name="R2"
-      footprint="0603"
       resistance="4.7k"
       schRotation={90}
       schX={3.9}
@@ -135,9 +133,7 @@ export default () => (
       connections={{
         pin1: sel.U1.pin5,
       }}
-      pcbX={-3.81}
-      pcbY={-4.75}
-      pcbRotation={180}
+      {...factoryFootprints.R2}
     />
 
     <solderjumper
@@ -155,6 +151,7 @@ export default () => (
       pcbX={0.9525}
       pcbY={-2.99}
       pcbRotation={90}
+      doNotPlace
     />
     <silkscreentext
       text="CS"
@@ -270,6 +267,7 @@ export default () => (
       pcbX={-2.41}
       pcbY={8.89}
       pcbRotation={180}
+      doNotPlace
     />
     <silkscreentext
       text="ADR:"

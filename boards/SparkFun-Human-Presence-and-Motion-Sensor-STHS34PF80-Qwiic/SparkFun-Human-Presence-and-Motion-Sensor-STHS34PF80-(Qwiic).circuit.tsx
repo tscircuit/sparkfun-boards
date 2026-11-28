@@ -70,6 +70,7 @@ const MotionSensor = () => (
       schX={2.5}
       schRotation={180}
       pcbY="-3.81"
+      doNotPlace
     />
     <resistor
       resistance="2.2k"
@@ -166,6 +167,7 @@ const MotionSensor = () => (
       connections={{
         pin2: "D1.pin1",
       }}
+      doNotPlace
     />
     <netlabel
       schX={6.5}
@@ -196,6 +198,7 @@ const MotionSensor = () => (
       pcbX="10.16"
       pcbY="3.81"
       layer="bottom"
+      doNotPlace
     />
     <resistor
       resistance="10k"
@@ -237,6 +240,7 @@ const MotionSensor = () => (
       pcbY={0}
       pcbRotation={0}
       layer="bottom"
+      doNotPlace
     />
     <resistor
       resistance="10k"

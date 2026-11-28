@@ -1,3 +1,4 @@
+import { factoryFootprints } from "./factory-footprints"
 import { LIS3DHTR } from "./LIS3DH"
 import { sel } from "tscircuit"
 
@@ -80,25 +81,20 @@ export default () => (
     <resistor
       name="R2"
       resistance="4.7k"
-      footprint="0603"
-      pcbY={2.45}
-      pcbX={-1.905}
-      pcbRotation={180}
       schX={5.5}
       schY={1.8}
       schRotation={90}
       connections={{ pin1: sel.U1.pin6 }}
+      {...factoryFootprints.R2}
     />
     <resistor
       name="R3"
       resistance="10k"
-      footprint="0603"
-      pcbY={2.45}
-      pcbX={4.318}
       schX={7.5}
       schY={1}
       schRotation={90}
       connections={{ pin1: sel.JP3.pin2, pin2: sel.net.VCC }}
+      {...factoryFootprints.R3}
     />
     <resistor
       name="R4"
@@ -208,6 +204,7 @@ export default () => (
       pcbRotation={-90}
       pcbY={0.058}
       footprint="solderjumper2_pw0.635_ph1.27_p0.9"
+      doNotPlace
     />
     <solderjumper
       name="JP4"
@@ -225,6 +222,7 @@ export default () => (
       pcbY={-1.651}
       bridgedPins={[["1", "2", "3"]]}
       footprint="solderjumper3_bridged123_pw0.635_ph1.27_p0.9"
+      doNotPlace
     />
 
     <hole diameter={3.302} pcbX={-8.89} />

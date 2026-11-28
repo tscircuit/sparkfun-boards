@@ -158,6 +158,7 @@ const MotionSensor = () => (
         pin2: "R3.pin2",
         pin1: "net.V3_3",
       }}
+      doNotPlace
     />
 
     <solderjumper
@@ -177,6 +178,7 @@ const MotionSensor = () => (
       }}
       pcbY={-4.8}
       pcbX={-3.6}
+      doNotPlace
     />
 
     <netlabel

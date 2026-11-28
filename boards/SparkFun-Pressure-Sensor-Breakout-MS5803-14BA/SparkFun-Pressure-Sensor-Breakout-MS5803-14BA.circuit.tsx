@@ -93,6 +93,7 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
           pcbX={-8.128}
           pcbY={2.489}
           pcbRotation={90}
+          doNotPlace
         />
         <solderjumper
           name="SJ2"
@@ -108,6 +109,7 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
           pcbY={0.762}
           pcbX={9}
           pcbRotation={180}
+          doNotPlace
         />
         <solderjumper
           name="SJ3"
@@ -123,6 +125,7 @@ export const SparkFunPressureSensorBreakoutMS580314BA01_00 = () => {
           pcbY={-3.302}
           pcbX={9}
           pcbRotation={180}
+          doNotPlace
         />
 
         <jumper

@@ -125,6 +125,7 @@ export default () => {
           pin3: sel.R4.pin2,
           pin1: sel.R5.pin2,
         }}
+        doNotPlace
       />
       <solderjumper
         connections={{ pin1: [sel.R2.pin1, sel.U1.pin5], pin2: "net.GND" }}
@@ -136,6 +137,7 @@ export default () => {
         layer={"bottom"}
         pcbX={9.34}
         pcbY={-6.9}
+        doNotPlace
       />
       <jumper
         name="JP3"

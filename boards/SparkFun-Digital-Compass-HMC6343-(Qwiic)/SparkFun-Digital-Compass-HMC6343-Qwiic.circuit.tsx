@@ -71,7 +71,7 @@ const HMC6343Qwiic = () => (
       footprint="0603"
       schX={9.985}
       schY={12.4}
-      pcbX={-6.015}
+      pcbX={-5.715}
       pcbY={0.952}
       pcbRotation={270}
       schRotation={-90}
@@ -150,6 +150,7 @@ const HMC6343Qwiic = () => (
       schY={12.502}
       pinCount={3}
       schRotation="-90deg"
+      doNotPlace
     />
 
     <resistor
@@ -223,6 +224,7 @@ const HMC6343Qwiic = () => (
       footprint="solderjumper2_bridged12_pw0.66_pl1.270_p1"
       pcbRotation={180}
       layer="bottom"
+      doNotPlace
     />
 
     <resistor
@@ -361,7 +363,7 @@ const HMC6343Qwiic = () => (
       }}
       schX={22.2}
       schY={4.7}
-      pcbX={-1.18}
+      pcbX={-1.08}
       pcbY={-11.43}
       connections={{
         GND: "net.GND",

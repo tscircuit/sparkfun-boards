@@ -195,6 +195,7 @@ export default () => (
         pin2: sel.net().VCC,
         pin3: sel.R2.pin2,
       }}
+      doNotPlace
     />
     <solderjumper
       name="JP3"
@@ -205,6 +206,7 @@ export default () => (
       pinCount={2}
       layer="bottom"
       schRotation={-90}
+      doNotPlace
     />
     <netlabel
       net="VCC"

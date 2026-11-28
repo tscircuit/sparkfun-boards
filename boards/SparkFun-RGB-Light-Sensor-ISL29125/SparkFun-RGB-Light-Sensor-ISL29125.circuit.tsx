@@ -94,6 +94,7 @@ export default () => (
       connections={{ pin1: sel.R3.pin2, pin3: sel.R2.pin2 }}
       cadModel={null}
       allowOffBoard
+      doNotPlace
     />
     <schematictext
       text="I2C Address:"

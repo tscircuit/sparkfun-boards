@@ -40,4 +40,12 @@ test("connector body overhang preserves copper-edge checks", () => {
   expect(checkBoardEdgeCopper(connectorAt(4))).toHaveLength(0)
   expect(checkBoardEdgeCopper(connectorAt(5))).toHaveLength(1)
   expect(checkBoardEdgeCopper(connectorAt(4.4))).toHaveLength(1)
+  const factoryRules = (padX: number) =>
+    connectorAt(padX).map((element) =>
+      element.type === "pcb_board"
+        ? { ...element, min_board_edge_clearance: 0.0762 }
+        : element,
+    )
+  expect(checkBoardEdgeCopper(factoryRules(4.4))).toHaveLength(0)
+  expect(checkBoardEdgeCopper(factoryRules(5))).toHaveLength(1)
 })

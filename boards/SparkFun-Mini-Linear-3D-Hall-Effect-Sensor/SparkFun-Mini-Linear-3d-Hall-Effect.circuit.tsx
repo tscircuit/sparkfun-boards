@@ -233,6 +233,7 @@ export default () => (
         pin3: sel.R2.pin2,
       }}
       layer="bottom"
+      doNotPlace
     />
 
     <resistor
@@ -542,6 +543,7 @@ export default () => (
         pin1: sel.D1.cathode,
         pin2: sel.net.GND,
       }}
+      doNotPlace
     />
     <netlabel
       net="GND"
@@ -581,6 +583,7 @@ export default () => (
         pin2: sel.R4.pin2,
       }}
       layer="bottom"
+      doNotPlace
     />
     <netlabel
       net="V3_3_SW"

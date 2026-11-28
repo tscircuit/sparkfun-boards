@@ -104,6 +104,7 @@ export default () => (
       layer="bottom"
       schRotation={90}
       connections={{ pin2: sel.net().V3_3 }}
+      doNotPlace
     />
     <netlabel
       net="SCL"

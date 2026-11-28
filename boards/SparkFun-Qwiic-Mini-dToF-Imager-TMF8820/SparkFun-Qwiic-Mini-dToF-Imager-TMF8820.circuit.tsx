@@ -148,6 +148,7 @@ export default () => (
       footprint="solderjumper3_bridged123_pw0.66_pl1.270_p1.041"
       bridgedPins={[["1", "2", "3"]]}
       schRotation={180}
+      doNotPlace
     />
     <jumper
       doNotPlace
@@ -327,6 +328,7 @@ export default () => (
       bridgedPins={[["1", "2"]]}
       connections={{ pin1: sel.R6.pin2, pin2: sel.net.V3_3 }}
       schRotation={90}
+      doNotPlace
     />
     <silkscreentext text="dToF" pcbX={7.7} pcbY={5} layer="bottom" />
     <silkscreentext text="TMF8820" pcbX={7.7} pcbY={3.5} layer="bottom" />

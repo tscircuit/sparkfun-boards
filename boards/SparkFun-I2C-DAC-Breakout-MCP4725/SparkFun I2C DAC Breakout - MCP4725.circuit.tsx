@@ -193,6 +193,7 @@ const I2CDACBREAKOUT = () => (
       connections={{
         pin2: sel.net.VCC,
       }}
+      doNotPlace
     />
     <solderjumper
       cadModel={null}
@@ -208,6 +209,7 @@ const I2CDACBREAKOUT = () => (
       connections={{
         pin1: sel.net.VCC,
       }}
+      doNotPlace
     />
 
     <hole name="MH1" diameter="3.302mm" pcbX="5.715mm" pcbY="5.715mm" />

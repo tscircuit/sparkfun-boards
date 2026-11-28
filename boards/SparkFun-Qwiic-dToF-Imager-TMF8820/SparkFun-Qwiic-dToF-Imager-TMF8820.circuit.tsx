@@ -152,6 +152,7 @@ export default () => (
       bridgedPins={[["1", "2", "3"]]}
       layer={"bottom"}
       schRotation={180}
+      doNotPlace
     />
     <jumper
       doNotPlace
@@ -322,6 +323,7 @@ export default () => (
       layer={"bottom"}
       connections={{ pin1: sel.R6.pin2, pin2: sel.net.V3_3 }}
       schRotation={90}
+      doNotPlace
     />
     <silkscreentext
       text="dToF"

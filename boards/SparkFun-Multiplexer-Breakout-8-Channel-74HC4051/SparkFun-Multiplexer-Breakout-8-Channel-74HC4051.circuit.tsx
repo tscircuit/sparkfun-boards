@@ -108,6 +108,7 @@ export default () => (
         pin1: sel.net.GND,
         pin2: sel.net().VEE,
       }}
+      doNotPlace
     />
     <schematictext
       text="JP1 shorts VEE to GND, if"

@@ -145,6 +145,7 @@ export default function SparkFunApds9960RgbGestureSensor() {
         schX={-4.75}
         schY={3.0}
         schHeight="0.4"
+        doNotPlace
       />
       <solderjumper
         name="SJ2"
@@ -156,6 +157,7 @@ export default function SparkFunApds9960RgbGestureSensor() {
         schRotation={90}
         schX={1}
         schY={0.5}
+        doNotPlace
       />
 
       <fiducial

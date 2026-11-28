@@ -144,6 +144,7 @@ export default () => (
       pcbX={0}
       pcbY={7.62}
       pcbRotation={270}
+      doNotPlace
     />
     <schematictext
       text="OE"

@@ -99,6 +99,7 @@ export default () => {
           pin3: sel.R4.pin2,
           pin1: sel.R5.pin2,
         }}
+        doNotPlace
       />
       <solderjumper
         connections={{ pin1: sel.net().V3_3 }}
@@ -111,6 +112,7 @@ export default () => {
         pcbX={-8.382}
         pcbY={-6.35}
         bridgedPins={[["1", "2"]]}
+        doNotPlace
       />
       <led
         connections={{ pin1: sel.net().GND }}

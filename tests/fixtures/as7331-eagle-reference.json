@@ -1,0 +1,745 @@
+{
+  "source": "https://github.com/sparkfun/SparkFun_Spectral_UV_Sensor_AS7331/blob/b1354e6939ff35adc6eac51b0e038a8428328bf9/Hardware/Qwiic_Mini/SparkFun_Qwiic_Mini_UV_Sensor_AS7331.brd",
+  "sha256": "04d38384ccb9ee222978faa438c38416a9f39accf765fea1e8b3d6ca1316cd59",
+  "pads": [
+    {
+      "component": "J1",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 8.903,
+      "y": 4.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J1",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 8.903,
+      "y": 3.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J1",
+      "hint": "pin3",
+      "type": "pcb_smtpad",
+      "x": 8.903,
+      "y": 2.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J1",
+      "hint": "pin4",
+      "type": "pcb_smtpad",
+      "x": 8.903,
+      "y": 1.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J1",
+      "hint": "pinNC1",
+      "type": "pcb_smtpad",
+      "x": 11.328,
+      "y": 5.34,
+      "layer": "top",
+      "width": 2.0,
+      "height": 1.2
+    },
+    {
+      "component": "J1",
+      "hint": "pinNC2",
+      "type": "pcb_smtpad",
+      "x": 11.328,
+      "y": -0.26,
+      "layer": "top",
+      "width": 2.0,
+      "height": 1.2
+    },
+    {
+      "component": "J2",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -8.903,
+      "y": 1.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J2",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -8.903,
+      "y": 2.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J2",
+      "hint": "pin3",
+      "type": "pcb_smtpad",
+      "x": -8.903,
+      "y": 3.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J2",
+      "hint": "pin4",
+      "type": "pcb_smtpad",
+      "x": -8.903,
+      "y": 4.04,
+      "layer": "top",
+      "width": 1.55,
+      "height": 0.6
+    },
+    {
+      "component": "J2",
+      "hint": "pinNC1",
+      "type": "pcb_smtpad",
+      "x": -11.328,
+      "y": -0.26,
+      "layer": "top",
+      "width": 2.0,
+      "height": 1.2
+    },
+    {
+      "component": "J2",
+      "hint": "pinNC2",
+      "type": "pcb_smtpad",
+      "x": -11.328,
+      "y": 5.34,
+      "layer": "top",
+      "width": 2.0,
+      "height": 1.2
+    },
+    {
+      "component": "U1",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -1.575,
+      "y": 3.798,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -1.575,
+      "y": 3.298,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin3",
+      "type": "pcb_smtpad",
+      "x": -1.575,
+      "y": 2.798,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin4",
+      "type": "pcb_smtpad",
+      "x": -1.575,
+      "y": 2.298,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin5",
+      "type": "pcb_smtpad",
+      "x": -0.75,
+      "y": 1.998,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin6",
+      "type": "pcb_smtpad",
+      "x": -0.25,
+      "y": 1.998,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin7",
+      "type": "pcb_smtpad",
+      "x": 0.25,
+      "y": 1.998,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin8",
+      "type": "pcb_smtpad",
+      "x": 0.75,
+      "y": 1.998,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin9",
+      "type": "pcb_smtpad",
+      "x": 1.575,
+      "y": 2.298,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin10",
+      "type": "pcb_smtpad",
+      "x": 1.575,
+      "y": 2.798,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin11",
+      "type": "pcb_smtpad",
+      "x": 1.575,
+      "y": 3.298,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin12",
+      "type": "pcb_smtpad",
+      "x": 1.575,
+      "y": 3.798,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin13",
+      "type": "pcb_smtpad",
+      "x": 0.75,
+      "y": 4.098,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin14",
+      "type": "pcb_smtpad",
+      "x": 0.25,
+      "y": 4.098,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin15",
+      "type": "pcb_smtpad",
+      "x": -0.25,
+      "y": 4.098,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "U1",
+      "hint": "pin16",
+      "type": "pcb_smtpad",
+      "x": -0.75,
+      "y": 4.098,
+      "layer": "bottom",
+      "width": 0.3,
+      "height": 0.3
+    },
+    {
+      "component": "SUPPLYTIE1",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -4.953,
+      "y": 1.778,
+      "layer": "bottom",
+      "width": 1.27,
+      "height": 0.635
+    },
+    {
+      "component": "SUPPLYTIE1",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -4.953,
+      "y": 3.048,
+      "layer": "bottom",
+      "width": 1.27,
+      "height": 0.635
+    },
+    {
+      "component": "J3",
+      "hint": "pin1",
+      "type": "pcb_plated_hole",
+      "x": 6.35,
+      "y": -5.08,
+      "layer": "through",
+      "width": 1.8796,
+      "height": 1.8796,
+      "drill": 1.016
+    },
+    {
+      "component": "J3",
+      "hint": "pin2",
+      "type": "pcb_plated_hole",
+      "x": 3.81,
+      "y": -5.08,
+      "layer": "through",
+      "width": 1.8796,
+      "height": 1.8796,
+      "drill": 1.016
+    },
+    {
+      "component": "J3",
+      "hint": "pin3",
+      "type": "pcb_plated_hole",
+      "x": 1.27,
+      "y": -5.08,
+      "layer": "through",
+      "width": 1.8796,
+      "height": 1.8796,
+      "drill": 1.016
+    },
+    {
+      "component": "J3",
+      "hint": "pin4",
+      "type": "pcb_plated_hole",
+      "x": -1.27,
+      "y": -5.08,
+      "layer": "through",
+      "width": 1.8796,
+      "height": 1.8796,
+      "drill": 1.016
+    },
+    {
+      "component": "J3",
+      "hint": "pin5",
+      "type": "pcb_plated_hole",
+      "x": -3.81,
+      "y": -5.08,
+      "layer": "through",
+      "width": 1.8796,
+      "height": 1.8796,
+      "drill": 1.016
+    },
+    {
+      "component": "J3",
+      "hint": "pin6",
+      "type": "pcb_plated_hole",
+      "x": -6.35,
+      "y": -5.08,
+      "layer": "through",
+      "width": 1.8796,
+      "height": 1.8796,
+      "drill": 1.016
+    },
+    {
+      "component": "R1",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -6.858,
+      "y": -3.04,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R1",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -6.858,
+      "y": -2.04,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R2",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -3.302,
+      "y": -3.04,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R2",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -3.302,
+      "y": -2.04,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "C1",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -3.048,
+      "y": 2.294,
+      "layer": "bottom",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "C1",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -3.048,
+      "y": 3.294,
+      "layer": "bottom",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "C2",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 3.048,
+      "y": 2.294,
+      "layer": "bottom",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "C2",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 3.048,
+      "y": 3.294,
+      "layer": "bottom",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "A0",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 1.2446,
+      "y": 2.286,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "A0",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 2.286,
+      "y": 2.286,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "A0",
+      "hint": "pin3",
+      "type": "pcb_smtpad",
+      "x": 3.3274,
+      "y": 2.286,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "A1",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -1.2446,
+      "y": 2.286,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "A1",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -2.286,
+      "y": 2.286,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "A1",
+      "hint": "pin3",
+      "type": "pcb_smtpad",
+      "x": -3.3274,
+      "y": 2.286,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "I2C",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -4.0386,
+      "y": -0.508,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "I2C",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -5.08,
+      "y": -0.508,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "I2C",
+      "hint": "pin3",
+      "type": "pcb_smtpad",
+      "x": -6.1214,
+      "y": -0.508,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "R3",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 1.016,
+      "y": -0.008,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R3",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 1.016,
+      "y": -1.008,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R4",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -1.016,
+      "y": -0.008,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R4",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": -1.016,
+      "y": -1.008,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "D1",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 7.112,
+      "y": 1.024,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "D1",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 7.112,
+      "y": 2.024,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R5",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 7.104,
+      "y": -0.508,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R5",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 6.104,
+      "y": -0.508,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "PWR",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 3.9497,
+      "y": -0.508,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "PWR",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 2.9083,
+      "y": -0.508,
+      "layer": "top",
+      "width": 0.6604,
+      "height": 1.27
+    },
+    {
+      "component": "R7",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": -1.4,
+      "y": 4.826,
+      "layer": "top",
+      "width": 1.6,
+      "height": 1.8
+    },
+    {
+      "component": "R7",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 1.4,
+      "y": 4.826,
+      "layer": "top",
+      "width": 1.6,
+      "height": 1.8
+    },
+    {
+      "component": "R6",
+      "hint": "pin1",
+      "type": "pcb_smtpad",
+      "x": 0.0,
+      "y": -2.024,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    },
+    {
+      "component": "R6",
+      "hint": "pin2",
+      "type": "pcb_smtpad",
+      "x": 0.0,
+      "y": -1.024,
+      "layer": "top",
+      "width": 0.6,
+      "height": 0.6
+    }
+  ],
+  "holes": [
+    {
+      "x": -10.16,
+      "y": -3.81,
+      "diameter": 3.048
+    },
+    {
+      "x": 10.16,
+      "y": -3.81,
+      "diameter": 3.048
+    }
+  ],
+  "expected_groups": [
+    [
+      "J1:pin1",
+      "J2:pin1",
+      "U1:pin1",
+      "U1:pin2",
+      "U1:pin5",
+      "U1:pin6",
+      "U1:pin7",
+      "U1:pin11",
+      "U1:pin14",
+      "U1:pin15",
+      "U1:pin16",
+      "SUPPLYTIE1:pin1",
+      "SUPPLYTIE1:pin2",
+      "J3:pin3",
+      "C1:pin2",
+      "C2:pin2",
+      "A0:pin2",
+      "A0:pin3",
+      "A1:pin2",
+      "A1:pin3",
+      "D1:pin1",
+      "R7:pin1"
+    ],
+    [
+      "J1:pin2",
+      "J2:pin2",
+      "U1:pin10",
+      "J3:pin4",
+      "R1:pin2",
+      "R2:pin2",
+      "C1:pin1",
+      "I2C:pin1",
+      "I2C:pin2",
+      "I2C:pin3",
+      "R5:pin2",
+      "PWR:pin1",
+      "PWR:pin2",
+      "R6:pin1"
+    ],
+    ["J1:pin3", "J2:pin3", "U1:pin12", "J3:pin5", "R2:pin1"],
+    ["J1:pin4", "J2:pin4", "U1:pin13", "J3:pin6", "R1:pin1"],
+    ["U1:pin3", "C2:pin1", "R3:pin2", "R4:pin2", "R6:pin2"],
+    ["U1:pin4", "R7:pin2"],
+    ["U1:pin8", "J3:pin1"],
+    ["U1:pin9", "J3:pin2"],
+    ["A0:pin1", "R3:pin1"],
+    ["A1:pin1", "R4:pin1"],
+    ["D1:pin2", "R5:pin1"]
+  ]
+}
